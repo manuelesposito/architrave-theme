@@ -1,0 +1,667 @@
+# Polish translations for the Architrave theme.
+# The compiled .mo beside this file is what WordPress reads; after editing
+# here, recompile with `python3 tools/compile-po.py languages/pl_PL.po languages/pl_PL.mo`.
+msgid ""
+msgstr ""
+"Project-Id-Version: Architrave\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: style.css
+msgid "A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page."
+msgstr "Motyw blokowy do pisania tekstów, które czyta się do końca. Spokojny panel boczny mieści nazwę, menu i wyszukiwarkę, a każdy artykuł leży na własnej karcie, złożony krojem stworzonym do długiego czytania. Czytelnicy wybierają rozmiar tekstu oraz jasny lub ciemny wygląd, a tryb skupienia odsuwa elementy sterujące na czas lektury. Długie wpisy zyskują spis treści zbudowany z nagłówków, każdy format wpisu ma własną kartę na stronie bloga, a strona archiwum wymienia wszystkie wpisy według lat. W parze z bezpłatną wtyczką Vibetiles możesz zmieniać projekt po swojemu: kolory, kroje pisma, rozmiary i odstępy, na żywo na stronie."
+
+#: style.css
+msgid "Architrave"
+msgstr "Architrave"
+
+#: functions.php:83
+msgid "Automatic"
+msgstr "Automatycznie"
+
+#: functions.php:82
+msgid "Text size"
+msgstr "Rozmiar czcionki"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xl"
+msgstr "spacing/xl"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/l"
+msgstr "spacing/l"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/m"
+msgstr "spacing/m"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/s"
+msgstr "spacing/s"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xs"
+msgstr "spacing/xs"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Article title"
+msgstr "Tytuł artykułu"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/l"
+msgstr "font-size/l"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section title"
+msgstr "Tytuł sekcji"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/m"
+msgstr "font-size/m"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/s"
+msgstr "font-size/s"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr "Newsreader"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Font/Sans"
+msgstr "Font/Sans"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr "Kontrast akcentu"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Akcent"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border strong"
+msgstr "Obramowanie mocne"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Obramowanie"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface inverse"
+msgstr "Powierzchnia odwrócona"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface selected"
+msgstr "Powierzchnia zaznaczona"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cards"
+msgstr "Karty"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ground"
+msgstr "Tło"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text subtle"
+msgstr "Tekst delikatny"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft text"
+msgstr "Tekst miękki"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text secondary"
+msgstr "Tekst drugorzędny"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "Tekst"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Papier"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr "Strona bez tytułu"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Archive"
+msgstr "Archiwum"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Stopka"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Navigation"
+msgstr "Nawigacja mobilna"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "Panel boczny"
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "Panel boczny"
+
+#: patterns/hidden-rail-nav.php:18
+msgctxt "navigation label"
+msgid "Site"
+msgstr "Witryna"
+
+#: patterns/hidden-rail-nav.php
+msgctxt "Pattern title"
+msgid "Site navigation"
+msgstr "Nawigacja witryny"
+
+#: patterns/hidden-posts-search.php:40
+msgid "Nothing here matched that. Fewer words usually finds more, and it is worth checking the spelling."
+msgstr "Nic tu nie pasuje do tego zapytania. Mniej słów zwykle daje więcej wyników, warto też sprawdzić pisownię."
+
+#: patterns/hidden-posts-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr "Wyniki wyszukiwania"
+
+#: patterns/hidden-posts-index.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "Najnowsze wpisy"
+
+#: patterns/hidden-posts-archive.php:42
+msgid "Nothing has been filed here yet."
+msgstr "Nic tu jeszcze nie ma."
+
+#: patterns/hidden-posts-archive.php:36 patterns/hidden-posts-index.php:36
+#: patterns/hidden-posts-search.php:34
+msgid "Next"
+msgstr "Dalej"
+
+#: patterns/hidden-posts-archive.php:34 patterns/hidden-posts-index.php:34
+#: patterns/hidden-posts-search.php:32
+msgid "Previous"
+msgstr "Wstecz"
+
+#: patterns/hidden-posts-archive.php:28 patterns/hidden-posts-index.php:28
+#: patterns/hidden-posts-search.php:26
+msgid "Read more"
+msgstr "Czytaj dalej"
+
+#: patterns/hidden-posts-archive.php
+msgctxt "Pattern title"
+msgid "Archive posts"
+msgstr "Wpisy w archiwum"
+
+#: patterns/hidden-mobile-nav.php:22
+msgid "Open menu"
+msgstr "Otwórz menu"
+
+#: patterns/hidden-mobile-nav.php
+msgctxt "Pattern title"
+msgid "Phone navigation"
+msgstr "Nawigacja na telefonie"
+
+#: patterns/hidden-404.php:30
+msgid "Back to the blog"
+msgstr "Wróć do bloga"
+
+#: patterns/hidden-404.php:27 patterns/hidden-mobile-nav.php:18
+#: patterns/hidden-mobile-nav.php:35 patterns/hidden-posts-archive.php:45
+#: patterns/hidden-posts-search.php:43 patterns/hidden-rail-nav.php:13
+msgid "Search"
+msgstr "Szukaj"
+
+#: patterns/hidden-404.php:24
+msgid "The page may have moved, or the address may have a typo in it. Searching usually finds it faster than guessing."
+msgstr "Strona mogła zostać przeniesiona albo w adresie jest literówka. Wyszukiwanie zwykle znajdzie ją szybciej niż zgadywanie."
+
+#: patterns/hidden-404.php:18
+msgid "Page not found"
+msgstr "Nie znaleziono strony"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Nie znaleziono strony"
+
+#: inc/post-tags.php:10
+msgid "Tags:"
+msgstr "Tagi:"
+
+#: inc/post-sections.php:153
+msgid "Show the sections of this article"
+msgstr "Pokaż sekcje tego artykułu"
+
+#: inc/post-ruler.php:42
+msgid "%s posts"
+msgstr "Wpisów: %s"
+
+#: inc/post-ruler.php:38
+msgid "The years on this page"
+msgstr "Lata na tej stronie"
+
+#: inc/post-ruler.php:37
+msgid "The posts on this page"
+msgstr "Wpisy na tej stronie"
+
+#: inc/post-neighbours.php:47
+msgid "More posts"
+msgstr "Więcej wpisów"
+
+#: inc/post-neighbours.php:17
+msgid "Next post"
+msgstr "Następny wpis"
+
+#: inc/post-neighbours.php:15
+msgid "Previous post"
+msgstr "Poprzedni wpis"
+
+#: inc/post-actions.php:89
+msgid "by %s"
+msgstr "autor: %s"
+
+#: inc/post-actions.php:50
+msgid "Newer post"
+msgstr "Nowszy wpis"
+
+#: inc/post-actions.php:49
+msgid "Older post"
+msgstr "Starszy wpis"
+
+#: inc/post-actions.php:41
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/post-actions.php:19 inc/post-actions.php:24
+msgid "Copy URL"
+msgstr "Kopiuj adres URL"
+
+#: inc/post-actions.php:16
+msgid "Could not copy"
+msgstr "Nie udało się skopiować"
+
+#: inc/page-updated.php:28
+msgid "Last updated %s"
+msgstr "Ostatnio zaktualizowano %s"
+
+#: inc/gallery-card.php:64
+msgid "%1$s more picture in %2$s"
+msgid_plural "%1$s more pictures in %2$s"
+msgstr[0] "Jeszcze %1$s zdjęcie w %2$s"
+msgstr[1] "Jeszcze %1$s zdjęcia w %2$s"
+msgstr[2] "Jeszcze %1$s zdjęć w %2$s"
+
+#: inc/frame.php:133
+msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
+msgstr "Odsuwa witrynę od krawędzi okna i unosi kolumnę tekstu na własną powierzchnię. Przewija się kolumna, nie okno. Wyłącz to ustawienie, jeśli przewijanie lub przeskok do nagłówka działa nieprawidłowo."
+
+#: inc/frame.php:132
+msgid "Frame the page"
+msgstr "Strona w ramce"
+
+#: inc/frame.php:111
+msgid "Layout"
+msgstr "Układ"
+
+#: inc/frame.php:56
+msgid "© %1$s %2$s. Theme: %3$s"
+msgstr "© %1$s %2$s. Motyw: %3$s"
+
+#: inc/comments-side.php:81
+msgid "Collapse comments"
+msgstr "Zwiń komentarze"
+
+#: inc/comments-side.php:71
+msgid "Comments"
+msgstr "Komentarze"
+
+#: inc/comments-side.php:47 inc/comments-side.php:49
+msgid "Comments closed"
+msgstr "Komentarze zamknięte"
+
+#: inc/comments-side.php:23
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentarz"
+msgstr[1] "%s komentarze"
+msgstr[2] "%s komentarzy"
+
+#: inc/comments-fold.php:42
+msgid "Hide comments"
+msgstr "Ukryj komentarze"
+
+#: inc/comments-fold.php:41
+msgid "Hide comment form"
+msgstr "Ukryj formularz komentarza"
+
+#: inc/comments-fold.php:13 inc/comments-side.php:56
+msgid "Show %s comment"
+msgid_plural "Show %s comments"
+msgstr[0] "Pokaż %s komentarz"
+msgstr[1] "Pokaż %s komentarze"
+msgstr[2] "Pokaż %s komentarzy"
+
+#: inc/comments-fold.php:9 inc/comments-side.php:53 inc/post-actions.php:61
+msgid "Leave a comment"
+msgstr "Dodaj komentarz"
+
+#: functions.php:1928
+msgid "All posts"
+msgstr "Wszystkie wpisy"
+
+#: functions.php:1918
+msgctxt "archive page slug"
+msgid "archive"
+msgstr "archiwum"
+
+#: functions.php:1853
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "Zapamiętaj moje dane w tej przeglądarce podczas pisania kolejnych komentarzy."
+
+#: functions.php:1789
+msgid "Exit focus mode"
+msgstr "Wyjdź z trybu skupienia"
+
+#: functions.php:1773 functions.php:1777 inc/post-sections.php:147
+#: inc/post-sections.php:148
+msgid "Contents"
+msgstr "Spis treści"
+
+#: functions.php:1723 functions.php:1726
+msgid "Language"
+msgstr "Język"
+
+#: functions.php:1640
+msgid "Expand sidebar"
+msgstr "Rozwiń panel boczny"
+
+#: functions.php:1639
+msgid "Collapse sidebar"
+msgstr "Zwiń panel boczny"
+
+#: functions.php:1530
+msgid "Only you can see this until it is approved."
+msgstr "Tylko ty to widzisz, dopóki komentarz nie zostanie zatwierdzony."
+
+#: functions.php:1472
+msgid "Replying to %s"
+msgstr "W odpowiedzi do %s"
+
+#: functions.php:1444
+msgid "Awaiting approval"
+msgstr "Oczekuje na zatwierdzenie"
+
+#: functions.php:1424
+msgid "Author"
+msgstr "Autor"
+
+#: functions.php:1394
+msgid "comment"
+msgstr "komentarz"
+
+#: functions.php:1394 inc/post-actions.php:67
+msgid "comments"
+msgstr "komentarze"
+
+#: functions.php:1386 inc/comments-side.php:19
+msgid "No comments yet"
+msgstr "Nie ma jeszcze komentarzy"
+
+#: functions.php:1317
+msgid "Anonymous"
+msgstr "Anonim"
+
+#: functions.php:1193 functions.php:1200
+msgid "Copy code"
+msgstr "Kopiuj kod"
+
+#: functions.php:1180
+msgid "Show fewer lines"
+msgstr "Pokaż mniej wierszy"
+
+#: functions.php:1179
+msgid "Show all %d lines"
+msgstr "Pokaż wszystkie wiersze (%d)"
+
+#: functions.php:720
+msgid "No posts yet."
+msgstr "Nie ma jeszcze wpisów."
+
+#: functions.php:592
+msgid "Lead"
+msgstr "Lead"
+
+#: functions.php:538 inc/post-ruler.php:40
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s wpis"
+msgstr[1] "%s wpisy"
+msgstr[2] "%s wpisów"
+
+#: functions.php:527
+msgid "No results"
+msgstr "Brak wyników"
+
+#: functions.php:526
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s wynik"
+msgstr[1] "%s wyniki"
+msgstr[2] "%s wyników"
+
+#: functions.php:466
+msgid "Submit"
+msgstr "Wyślij"
+
+#: functions.php:265
+msgid "Show %d pictures"
+msgstr "Pokaż zdjęcia (%d)"
+
+#: functions.php:263
+msgid "Show picture"
+msgstr "Pokaż zdjęcie"
+
+#: functions.php:137
+msgid "Skip to content"
+msgstr "Przejdź do treści"
+
+#: functions.php:93
+msgid "Large"
+msgstr "Duży"
+
+#: functions.php:92
+msgid "Comfortable"
+msgstr "Wygodny"
+
+#: functions.php:91
+msgid "Default"
+msgstr "Domyślny"
+
+#: functions.php:90
+msgid "Compact"
+msgstr "Zwarty"
+
+#: functions.php:89
+msgid "Small"
+msgstr "Mały"
+
+#: functions.php:88
+msgid "Dark"
+msgstr "Ciemny"
+
+#: functions.php:87
+msgid "Light"
+msgstr "Jasny"
+
+#: functions.php:86
+msgid "System"
+msgstr "Systemowy"
+
+#: functions.php:85
+msgid "Grey"
+msgstr "Szary"
+
+#: functions.php:84
+msgid "Colour"
+msgstr "Kolor"
+
+#: functions.php:81
+msgid "Appearance"
+msgstr "Wygląd"
+
+#: functions.php:80
+msgid "Mode"
+msgstr "Tryb"
+
+#: functions.php:79
+msgid "Reading size"
+msgstr "Rozmiar tekstu"
+
+#: functions.php:78
+msgid "Colours"
+msgstr "Kolory"
+
+#: functions.php:77 functions.php:1784 functions.php:1789
+msgid "Focus mode"
+msgstr "Tryb skupienia"
+
+#: functions.php:76
+msgid "Site"
+msgstr "Witryna"
+
+#: functions.php:75
+msgid "Paper"
+msgstr "Papier"
+
+#: functions.php:74
+msgid "Night fire"
+msgstr "Nocny ogień"
+
+#: functions.php:73
+msgid "Ash blue"
+msgstr "Popielaty błękit"
+
+#: functions.php:72
+msgid "Radar night"
+msgstr "Noc radaru"
+
+#: functions.php:71
+msgid "Sun clay"
+msgstr "Słoneczna glina"
+
+#: functions.php:70
+msgid "Violet light"
+msgstr "Fioletowe światło"
+
+#: functions.php:68
+msgid "Huge"
+msgstr "Ogromny"
+
+#: functions.php:67
+msgid "Tiny"
+msgstr "Drobny"
+
+#: functions.php:66
+msgid "Quotes"
+msgstr "Cytaty"
+
+#: functions.php:65 inc/post-actions.php:15
+msgid "Copied"
+msgstr "Skopiowano"
+
+#: functions.php:64
+msgid "Close"
+msgstr "Zamknij"
+
+#: functions.php:63
+msgid "Larger"
+msgstr "Większy"
+
+#: functions.php:62
+msgid "Smaller"
+msgstr "Mniejszy"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Reading settings"
+msgstr "Ustawienia czytania"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Design"
+msgstr "Projekt"
+
+#: functions.php:48 patterns/hidden-sidebar.php:31
+msgid "More"
+msgstr "Więcej"
+
+#: style.css
+msgid "https://elmastudio.de/en/architrave/"
+msgstr "https://elmastudio.de/en/architrave/"
+
+#: style.css
+msgid "https://elmastudio.de"
+msgstr "https://elmastudio.de"
+
+#: style.css
+msgid "Elmastudio"
+msgstr "Elmastudio"
+
+#: inc/comments-mentions.php:141
+msgid "Pingbacks"
+msgstr "Pingbacki"
+
+#: functions.php:702
+msgid "Close menu"
+msgstr "Zamknij menu"
+
+#: functions.php:703
+msgid "Close search"
+msgstr "Zamknij wyszukiwanie"
+
+#: functions.php:766
+msgid "Press ⌘C"
+msgstr "Naciśnij ⌘C"
+
+#: functions.php:768
+msgid "Code, scrollable"
+msgstr "Kod, przewijany"
+
+#: inc/post-ruler.php:78
+msgid "Post %s"
+msgstr "Wpis %s"

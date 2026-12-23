@@ -1,0 +1,657 @@
+# Japanese translations for the Architrave theme.
+# The compiled .mo beside this file is what WordPress reads; after editing
+# here, recompile with `python3 tools/compile-po.py languages/ja.po languages/ja.mo`.
+msgid ""
+msgstr ""
+"Project-Id-Version: Architrave\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: style.css
+msgid "A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page."
+msgstr "最後まで読んでもらえる文章のためのブロックテーマです。静かなサイドバーにサイト名、メニュー、検索をまとめ、どの記事も長文読書のために選ばれた書体で、それぞれ独立したシートの上に置かれます。読者は文字サイズと明暗を選べ、フォーカスモードは読んでいる間、操作部を控えさせます。長い投稿には見出しから目次が作られ、投稿フォーマットごとにブログページで固有のカードが用意され、アーカイブページにはすべての投稿が年ごとに並びます。無料の Vibetiles プラグインと組み合わせれば、色、フォント、サイズ、余白をページ上でリアルタイムに変えて、デザインを自分のものにできます。"
+
+#: style.css
+msgid "Architrave"
+msgstr "Architrave"
+
+#: functions.php:83
+msgid "Automatic"
+msgstr "自動"
+
+#: functions.php:82
+msgid "Text size"
+msgstr "文字サイズ"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xl"
+msgstr "spacing/xl"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/l"
+msgstr "spacing/l"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/m"
+msgstr "spacing/m"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/s"
+msgstr "spacing/s"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xs"
+msgstr "spacing/xs"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Article title"
+msgstr "記事タイトル"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/l"
+msgstr "font-size/l"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section title"
+msgstr "セクションタイトル"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/m"
+msgstr "font-size/m"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/s"
+msgstr "font-size/s"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr "Newsreader"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Font/Sans"
+msgstr "Font/Sans"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr "アクセントコントラスト"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "アクセント"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border strong"
+msgstr "境界線（強）"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "境界線"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface inverse"
+msgstr "反転サーフェス"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface selected"
+msgstr "選択サーフェス"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cards"
+msgstr "カード"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ground"
+msgstr "地"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text subtle"
+msgstr "文字（控えめ）"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft text"
+msgstr "文字（ソフト）"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text secondary"
+msgstr "文字（サブ）"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "文字"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr "紙"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr "ページ（タイトルなし）"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Archive"
+msgstr "アーカイブ"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "フッター"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Navigation"
+msgstr "モバイルナビゲーション"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "サイドバー"
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "サイドバー"
+
+#: patterns/hidden-rail-nav.php:18
+msgctxt "navigation label"
+msgid "Site"
+msgstr "サイト"
+
+#: patterns/hidden-rail-nav.php
+msgctxt "Pattern title"
+msgid "Site navigation"
+msgstr "サイトナビゲーション"
+
+#: patterns/hidden-posts-search.php:40
+msgid "Nothing here matched that. Fewer words usually finds more, and it is worth checking the spelling."
+msgstr "一致するものは見つかりませんでした。語数を減らすと見つかりやすくなります。綴りの確認もおすすめします。"
+
+#: patterns/hidden-posts-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr "検索結果"
+
+#: patterns/hidden-posts-index.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "最新の投稿"
+
+#: patterns/hidden-posts-archive.php:42
+msgid "Nothing has been filed here yet."
+msgstr "ここにはまだ何もありません。"
+
+#: patterns/hidden-posts-archive.php:36 patterns/hidden-posts-index.php:36
+#: patterns/hidden-posts-search.php:34
+msgid "Next"
+msgstr "次へ"
+
+#: patterns/hidden-posts-archive.php:34 patterns/hidden-posts-index.php:34
+#: patterns/hidden-posts-search.php:32
+msgid "Previous"
+msgstr "前へ"
+
+#: patterns/hidden-posts-archive.php:28 patterns/hidden-posts-index.php:28
+#: patterns/hidden-posts-search.php:26
+msgid "Read more"
+msgstr "続きを読む"
+
+#: patterns/hidden-posts-archive.php
+msgctxt "Pattern title"
+msgid "Archive posts"
+msgstr "アーカイブの投稿"
+
+#: patterns/hidden-mobile-nav.php:22
+msgid "Open menu"
+msgstr "メニューを開く"
+
+#: patterns/hidden-mobile-nav.php
+msgctxt "Pattern title"
+msgid "Phone navigation"
+msgstr "スマートフォンナビゲーション"
+
+#: patterns/hidden-404.php:30
+msgid "Back to the blog"
+msgstr "ブログに戻る"
+
+#: patterns/hidden-404.php:27 patterns/hidden-mobile-nav.php:18
+#: patterns/hidden-mobile-nav.php:35 patterns/hidden-posts-archive.php:45
+#: patterns/hidden-posts-search.php:43 patterns/hidden-rail-nav.php:13
+msgid "Search"
+msgstr "検索"
+
+#: patterns/hidden-404.php:24
+msgid "The page may have moved, or the address may have a typo in it. Searching usually finds it faster than guessing."
+msgstr "ページが移動したか、アドレスに誤りがあるかもしれません。推測するより、検索したほうが早く見つかります。"
+
+#: patterns/hidden-404.php:18
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#: inc/post-tags.php:10
+msgid "Tags:"
+msgstr "タグ:"
+
+#: inc/post-sections.php:153
+msgid "Show the sections of this article"
+msgstr "この記事の目次を表示"
+
+#: inc/post-ruler.php:42
+msgid "%s posts"
+msgstr "%s件の投稿"
+
+#: inc/post-ruler.php:38
+msgid "The years on this page"
+msgstr "このページの年"
+
+#: inc/post-ruler.php:37
+msgid "The posts on this page"
+msgstr "このページの投稿"
+
+#: inc/post-neighbours.php:47
+msgid "More posts"
+msgstr "他の投稿"
+
+#: inc/post-neighbours.php:17
+msgid "Next post"
+msgstr "次の投稿"
+
+#: inc/post-neighbours.php:15
+msgid "Previous post"
+msgstr "前の投稿"
+
+#: inc/post-actions.php:89
+msgid "by %s"
+msgstr "投稿者: %s"
+
+#: inc/post-actions.php:50
+msgid "Newer post"
+msgstr "新しい投稿"
+
+#: inc/post-actions.php:49
+msgid "Older post"
+msgstr "古い投稿"
+
+#: inc/post-actions.php:41
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/post-actions.php:19 inc/post-actions.php:24
+msgid "Copy URL"
+msgstr "URL をコピー"
+
+#: inc/post-actions.php:16
+msgid "Could not copy"
+msgstr "コピーできませんでした"
+
+#: inc/page-updated.php:28
+msgid "Last updated %s"
+msgstr "最終更新 %s"
+
+#: inc/gallery-card.php:64
+msgid "%1$s more picture in %2$s"
+msgid_plural "%1$s more pictures in %2$s"
+msgstr[0] "%2$s にはあと%1$s枚の画像があります"
+
+#: inc/frame.php:133
+msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
+msgstr "サイトをウィンドウの端から内側に収め、読書カラムを独立した面の上に浮かせます。ウィンドウではなくカラムがスクロールします。スクロールや見出しへの移動がうまく動かないときはオフにしてください。"
+
+#: inc/frame.php:132
+msgid "Frame the page"
+msgstr "ページを枠に収める"
+
+#: inc/frame.php:111
+msgid "Layout"
+msgstr "レイアウト"
+
+#: inc/frame.php:56
+msgid "© %1$s %2$s. Theme: %3$s"
+msgstr "© %1$s %2$s. テーマ: %3$s"
+
+#: inc/comments-side.php:81
+msgid "Collapse comments"
+msgstr "コメントを折りたたむ"
+
+#: inc/comments-side.php:71
+msgid "Comments"
+msgstr "コメント"
+
+#: inc/comments-side.php:47 inc/comments-side.php:49
+msgid "Comments closed"
+msgstr "コメントは受け付けていません"
+
+#: inc/comments-side.php:23
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s件のコメント"
+
+#: inc/comments-fold.php:42
+msgid "Hide comments"
+msgstr "コメントを隠す"
+
+#: inc/comments-fold.php:41
+msgid "Hide comment form"
+msgstr "コメントフォームを隠す"
+
+#: inc/comments-fold.php:13 inc/comments-side.php:56
+msgid "Show %s comment"
+msgid_plural "Show %s comments"
+msgstr[0] "%s件のコメントを表示"
+
+#: inc/comments-fold.php:9 inc/comments-side.php:53 inc/post-actions.php:61
+msgid "Leave a comment"
+msgstr "コメントする"
+
+#: functions.php:1928
+msgid "All posts"
+msgstr "すべての投稿"
+
+#: functions.php:1918
+msgctxt "archive page slug"
+msgid "archive"
+msgstr "archive"
+
+#: functions.php:1853
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する。"
+
+#: functions.php:1789
+msgid "Exit focus mode"
+msgstr "フォーカスモードを終了"
+
+#: functions.php:1773 functions.php:1777 inc/post-sections.php:147
+#: inc/post-sections.php:148
+msgid "Contents"
+msgstr "目次"
+
+#: functions.php:1723 functions.php:1726
+msgid "Language"
+msgstr "言語"
+
+#: functions.php:1640
+msgid "Expand sidebar"
+msgstr "サイドバーを開く"
+
+#: functions.php:1639
+msgid "Collapse sidebar"
+msgstr "サイドバーを閉じる"
+
+#: functions.php:1530
+msgid "Only you can see this until it is approved."
+msgstr "承認されるまで、このコメントはあなたにしか表示されません。"
+
+#: functions.php:1472
+msgid "Replying to %s"
+msgstr "%s への返信"
+
+#: functions.php:1444
+msgid "Awaiting approval"
+msgstr "承認待ち"
+
+#: functions.php:1424
+msgid "Author"
+msgstr "投稿者"
+
+#: functions.php:1394
+msgid "comment"
+msgstr "コメント"
+
+#: functions.php:1394 inc/post-actions.php:67
+msgid "comments"
+msgstr "コメント"
+
+#: functions.php:1386 inc/comments-side.php:19
+msgid "No comments yet"
+msgstr "コメントはまだありません"
+
+#: functions.php:1317
+msgid "Anonymous"
+msgstr "匿名"
+
+#: functions.php:1193 functions.php:1200
+msgid "Copy code"
+msgstr "コードをコピー"
+
+#: functions.php:1180
+msgid "Show fewer lines"
+msgstr "表示する行を減らす"
+
+#: functions.php:1179
+msgid "Show all %d lines"
+msgstr "%d行すべてを表示"
+
+#: functions.php:720
+msgid "No posts yet."
+msgstr "投稿はまだありません。"
+
+#: functions.php:592
+msgid "Lead"
+msgstr "リード"
+
+#: functions.php:538 inc/post-ruler.php:40
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s件の投稿"
+
+#: functions.php:527
+msgid "No results"
+msgstr "結果なし"
+
+#: functions.php:526
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s件の結果"
+
+#: functions.php:466
+msgid "Submit"
+msgstr "送信"
+
+#: functions.php:265
+msgid "Show %d pictures"
+msgstr "%d枚の画像を表示"
+
+#: functions.php:263
+msgid "Show picture"
+msgstr "画像を表示"
+
+#: functions.php:137
+msgid "Skip to content"
+msgstr "コンテンツへスキップ"
+
+#: functions.php:93
+msgid "Large"
+msgstr "大"
+
+#: functions.php:92
+msgid "Comfortable"
+msgstr "ゆったり"
+
+#: functions.php:91
+msgid "Default"
+msgstr "標準"
+
+#: functions.php:90
+msgid "Compact"
+msgstr "コンパクト"
+
+#: functions.php:89
+msgid "Small"
+msgstr "小"
+
+#: functions.php:88
+msgid "Dark"
+msgstr "ダーク"
+
+#: functions.php:87
+msgid "Light"
+msgstr "ライト"
+
+#: functions.php:86
+msgid "System"
+msgstr "システム"
+
+#: functions.php:85
+msgid "Grey"
+msgstr "グレー"
+
+#: functions.php:84
+msgid "Colour"
+msgstr "カラー"
+
+#: functions.php:81
+msgid "Appearance"
+msgstr "外観"
+
+#: functions.php:80
+msgid "Mode"
+msgstr "モード"
+
+#: functions.php:79
+msgid "Reading size"
+msgstr "文字の大きさ"
+
+#: functions.php:78
+msgid "Colours"
+msgstr "配色"
+
+#: functions.php:77 functions.php:1784 functions.php:1789
+msgid "Focus mode"
+msgstr "フォーカスモード"
+
+#: functions.php:76
+msgid "Site"
+msgstr "サイト"
+
+#: functions.php:75
+msgid "Paper"
+msgstr "紙"
+
+#: functions.php:74
+msgid "Night fire"
+msgstr "夜の焔"
+
+#: functions.php:73
+msgid "Ash blue"
+msgstr "灰青"
+
+#: functions.php:72
+msgid "Radar night"
+msgstr "レーダーの夜"
+
+#: functions.php:71
+msgid "Sun clay"
+msgstr "陽の土"
+
+#: functions.php:70
+msgid "Violet light"
+msgstr "菫の光"
+
+#: functions.php:68
+msgid "Huge"
+msgstr "特大"
+
+#: functions.php:67
+msgid "Tiny"
+msgstr "極小"
+
+#: functions.php:66
+msgid "Quotes"
+msgstr "引用"
+
+#: functions.php:65 inc/post-actions.php:15
+msgid "Copied"
+msgstr "コピーしました"
+
+#: functions.php:64
+msgid "Close"
+msgstr "閉じる"
+
+#: functions.php:63
+msgid "Larger"
+msgstr "大きく"
+
+#: functions.php:62
+msgid "Smaller"
+msgstr "小さく"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Reading settings"
+msgstr "読書設定"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Design"
+msgstr "デザイン"
+
+#: functions.php:48 patterns/hidden-sidebar.php:31
+msgid "More"
+msgstr "その他"
+
+#: style.css
+msgid "https://elmastudio.de/en/architrave/"
+msgstr "https://elmastudio.de/en/architrave/"
+
+#: style.css
+msgid "https://elmastudio.de"
+msgstr "https://elmastudio.de"
+
+#: style.css
+msgid "Elmastudio"
+msgstr "Elmastudio"
+
+#: inc/comments-mentions.php:141
+msgid "Pingbacks"
+msgstr "ピンバック"
+
+#: functions.php:702
+msgid "Close menu"
+msgstr "メニューを閉じる"
+
+#: functions.php:703
+msgid "Close search"
+msgstr "検索を閉じる"
+
+#: functions.php:766
+msgid "Press ⌘C"
+msgstr "⌘C を押してください"
+
+#: functions.php:768
+msgid "Code, scrollable"
+msgstr "コード（スクロール可能）"
+
+#: inc/post-ruler.php:78
+msgid "Post %s"
+msgstr "投稿 %s"

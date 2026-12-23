@@ -1,0 +1,662 @@
+# Turkish translations for the Architrave theme.
+# The compiled .mo beside this file is what WordPress reads; after editing
+# here, recompile with `python3 tools/compile-po.py languages/tr_TR.po languages/tr_TR.mo`.
+msgid ""
+msgstr ""
+"Project-Id-Version: Architrave\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: style.css
+msgid "A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page."
+msgstr "Sonuna kadar okunan yazılar için bir blok tema. Sessiz bir kenar çubuğu adı, menüyü ve aramayı taşır; her yazı, uzun okumalar için seçilmiş bir yazı tipiyle kendi sayfası üzerinde durur. Okurlar metin boyutunu ve açık ya da koyu görünümü seçer; odak modu okurken denetimleri geri çeker. Uzun yazılar başlıklarından bir içindekiler listesi kazanır, her yazı biçiminin blog sayfasında kendi kartı vardır ve bir arşiv sayfası tüm yazıları yıla göre listeler. Tasarımı kendinize göre uyarlamak için ücretsiz Vibetiles eklentisiyle birlikte kullanın: renkler, yazı tipleri, boyutlar ve boşluklar doğrudan sayfa üzerinde canlı olarak değişir."
+
+#: style.css
+msgid "Architrave"
+msgstr "Architrave"
+
+#: functions.php:83
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: functions.php:82
+msgid "Text size"
+msgstr "Metin boyutu"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xl"
+msgstr "spacing/xl"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/l"
+msgstr "spacing/l"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/m"
+msgstr "spacing/m"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/s"
+msgstr "spacing/s"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xs"
+msgstr "spacing/xs"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Article title"
+msgstr "Yazı başlığı"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/l"
+msgstr "font-size/l"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section title"
+msgstr "Bölüm başlığı"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/m"
+msgstr "font-size/m"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/s"
+msgstr "font-size/s"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr "Newsreader"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Font/Sans"
+msgstr "Font/Sans"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr "Vurgu kontrastı"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Vurgu"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border strong"
+msgstr "Güçlü kenarlık"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Kenarlık"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface inverse"
+msgstr "Ters yüzey"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface selected"
+msgstr "Seçili yüzey"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cards"
+msgstr "Kartlar"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ground"
+msgstr "Zemin"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text subtle"
+msgstr "Silik metin"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft text"
+msgstr "Yumuşak metin"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text secondary"
+msgstr "İkincil metin"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "Metin"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Kâğıt"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr "Sayfa, başlıksız"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Archive"
+msgstr "Arşiv"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Alt bölüm"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Navigation"
+msgstr "Mobil dolaşım"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+#: patterns/hidden-rail-nav.php:18
+msgctxt "navigation label"
+msgid "Site"
+msgstr "Site"
+
+#: patterns/hidden-rail-nav.php
+msgctxt "Pattern title"
+msgid "Site navigation"
+msgstr "Site dolaşımı"
+
+#: patterns/hidden-posts-search.php:40
+msgid "Nothing here matched that. Fewer words usually finds more, and it is worth checking the spelling."
+msgstr "Buna uyan bir şey bulunamadı. Daha az sözcük genellikle daha çok sonuç bulur; yazımı denetlemek de iyi olur."
+
+#: patterns/hidden-posts-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr "Arama sonuçları"
+
+#: patterns/hidden-posts-index.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "Son yazılar"
+
+#: patterns/hidden-posts-archive.php:42
+msgid "Nothing has been filed here yet."
+msgstr "Buraya henüz bir şey eklenmedi."
+
+#: patterns/hidden-posts-archive.php:36 patterns/hidden-posts-index.php:36
+#: patterns/hidden-posts-search.php:34
+msgid "Next"
+msgstr "Sonraki"
+
+#: patterns/hidden-posts-archive.php:34 patterns/hidden-posts-index.php:34
+#: patterns/hidden-posts-search.php:32
+msgid "Previous"
+msgstr "Önceki"
+
+#: patterns/hidden-posts-archive.php:28 patterns/hidden-posts-index.php:28
+#: patterns/hidden-posts-search.php:26
+msgid "Read more"
+msgstr "Devamını oku"
+
+#: patterns/hidden-posts-archive.php
+msgctxt "Pattern title"
+msgid "Archive posts"
+msgstr "Arşiv yazıları"
+
+#: patterns/hidden-mobile-nav.php:22
+msgid "Open menu"
+msgstr "Menüyü aç"
+
+#: patterns/hidden-mobile-nav.php
+msgctxt "Pattern title"
+msgid "Phone navigation"
+msgstr "Telefon dolaşımı"
+
+#: patterns/hidden-404.php:30
+msgid "Back to the blog"
+msgstr "Bloga dön"
+
+#: patterns/hidden-404.php:27 patterns/hidden-mobile-nav.php:18
+#: patterns/hidden-mobile-nav.php:35 patterns/hidden-posts-archive.php:45
+#: patterns/hidden-posts-search.php:43 patterns/hidden-rail-nav.php:13
+msgid "Search"
+msgstr "Ara"
+
+#: patterns/hidden-404.php:24
+msgid "The page may have moved, or the address may have a typo in it. Searching usually finds it faster than guessing."
+msgstr "Sayfa taşınmış ya da adreste bir yazım hatası olabilir. Aramak, genellikle tahmin etmekten daha hızlı sonuç verir."
+
+#: patterns/hidden-404.php:18
+msgid "Page not found"
+msgstr "Sayfa bulunamadı"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Sayfa bulunamadı"
+
+#: inc/post-tags.php:10
+msgid "Tags:"
+msgstr "Etiketler:"
+
+#: inc/post-sections.php:153
+msgid "Show the sections of this article"
+msgstr "Bu yazının bölümlerini göster"
+
+#: inc/post-ruler.php:42
+msgid "%s posts"
+msgstr "%s yazı"
+
+#: inc/post-ruler.php:38
+msgid "The years on this page"
+msgstr "Bu sayfadaki yıllar"
+
+#: inc/post-ruler.php:37
+msgid "The posts on this page"
+msgstr "Bu sayfadaki yazılar"
+
+#: inc/post-neighbours.php:47
+msgid "More posts"
+msgstr "Diğer yazılar"
+
+#: inc/post-neighbours.php:17
+msgid "Next post"
+msgstr "Sonraki yazı"
+
+#: inc/post-neighbours.php:15
+msgid "Previous post"
+msgstr "Önceki yazı"
+
+#: inc/post-actions.php:89
+msgid "by %s"
+msgstr "%s tarafından"
+
+#: inc/post-actions.php:50
+msgid "Newer post"
+msgstr "Daha yeni yazı"
+
+#: inc/post-actions.php:49
+msgid "Older post"
+msgstr "Daha eski yazı"
+
+#: inc/post-actions.php:41
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/post-actions.php:19 inc/post-actions.php:24
+msgid "Copy URL"
+msgstr "URL'yi kopyala"
+
+#: inc/post-actions.php:16
+msgid "Could not copy"
+msgstr "Kopyalanamadı"
+
+#: inc/page-updated.php:28
+msgid "Last updated %s"
+msgstr "Son güncelleme %s"
+
+#: inc/gallery-card.php:64
+msgid "%1$s more picture in %2$s"
+msgid_plural "%1$s more pictures in %2$s"
+msgstr[0] "%2$s içinde %1$s resim daha"
+msgstr[1] "%2$s içinde %1$s resim daha"
+
+#: inc/frame.php:133
+msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
+msgstr "Siteyi pencerenin kenarından içeri alır ve okuma sütununu kendi yüzeyine çıkarır. Pencere yerine sütun kaydırılır. Kaydırma ya da bir başlığa atlama düzgün çalışmıyorsa bunu kapatın."
+
+#: inc/frame.php:132
+msgid "Frame the page"
+msgstr "Sayfayı çerçevele"
+
+#: inc/frame.php:111
+msgid "Layout"
+msgstr "Yerleşim"
+
+#: inc/frame.php:56
+msgid "© %1$s %2$s. Theme: %3$s"
+msgstr "© %1$s %2$s. Tema: %3$s"
+
+#: inc/comments-side.php:81
+msgid "Collapse comments"
+msgstr "Yorumları daralt"
+
+#: inc/comments-side.php:71
+msgid "Comments"
+msgstr "Yorumlar"
+
+#: inc/comments-side.php:47 inc/comments-side.php:49
+msgid "Comments closed"
+msgstr "Yorumlar kapalı"
+
+#: inc/comments-side.php:23
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s yorum"
+msgstr[1] "%s yorum"
+
+#: inc/comments-fold.php:42
+msgid "Hide comments"
+msgstr "Yorumları gizle"
+
+#: inc/comments-fold.php:41
+msgid "Hide comment form"
+msgstr "Yorum formunu gizle"
+
+#: inc/comments-fold.php:13 inc/comments-side.php:56
+msgid "Show %s comment"
+msgid_plural "Show %s comments"
+msgstr[0] "%s yorumu göster"
+msgstr[1] "%s yorumu göster"
+
+#: inc/comments-fold.php:9 inc/comments-side.php:53 inc/post-actions.php:61
+msgid "Leave a comment"
+msgstr "Yorum yapın"
+
+#: functions.php:1928
+msgid "All posts"
+msgstr "Tüm yazılar"
+
+#: functions.php:1918
+msgctxt "archive page slug"
+msgid "archive"
+msgstr "arsiv"
+
+#: functions.php:1853
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "Bir dahaki sefere yorum yaptığımda kullanılmak üzere adımı, e-posta adresimi ve web site adresimi bu tarayıcıya kaydet."
+
+#: functions.php:1789
+msgid "Exit focus mode"
+msgstr "Odak modundan çık"
+
+#: functions.php:1773 functions.php:1777 inc/post-sections.php:147
+#: inc/post-sections.php:148
+msgid "Contents"
+msgstr "İçindekiler"
+
+#: functions.php:1723 functions.php:1726
+msgid "Language"
+msgstr "Dil"
+
+#: functions.php:1640
+msgid "Expand sidebar"
+msgstr "Kenar çubuğunu genişlet"
+
+#: functions.php:1639
+msgid "Collapse sidebar"
+msgstr "Kenar çubuğunu daralt"
+
+#: functions.php:1530
+msgid "Only you can see this until it is approved."
+msgstr "Onaylanana kadar bunu yalnızca siz görebilirsiniz."
+
+#: functions.php:1472
+msgid "Replying to %s"
+msgstr "%s adlı kişiye yanıt"
+
+#: functions.php:1444
+msgid "Awaiting approval"
+msgstr "Onay bekliyor"
+
+#: functions.php:1424
+msgid "Author"
+msgstr "Yazar"
+
+#: functions.php:1394
+msgid "comment"
+msgstr "yorum"
+
+#: functions.php:1394 inc/post-actions.php:67
+msgid "comments"
+msgstr "yorum"
+
+#: functions.php:1386 inc/comments-side.php:19
+msgid "No comments yet"
+msgstr "Henüz yorum yok"
+
+#: functions.php:1317
+msgid "Anonymous"
+msgstr "Anonim"
+
+#: functions.php:1193 functions.php:1200
+msgid "Copy code"
+msgstr "Kodu kopyala"
+
+#: functions.php:1180
+msgid "Show fewer lines"
+msgstr "Daha az satır göster"
+
+#: functions.php:1179
+msgid "Show all %d lines"
+msgstr "%d satırın tümünü göster"
+
+#: functions.php:720
+msgid "No posts yet."
+msgstr "Henüz yazı yok."
+
+#: functions.php:592
+msgid "Lead"
+msgstr "Giriş"
+
+#: functions.php:538 inc/post-ruler.php:40
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s yazı"
+msgstr[1] "%s yazı"
+
+#: functions.php:527
+msgid "No results"
+msgstr "Sonuç yok"
+
+#: functions.php:526
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s sonuç"
+msgstr[1] "%s sonuç"
+
+#: functions.php:466
+msgid "Submit"
+msgstr "Gönder"
+
+#: functions.php:265
+msgid "Show %d pictures"
+msgstr "%d resmi göster"
+
+#: functions.php:263
+msgid "Show picture"
+msgstr "Resmi göster"
+
+#: functions.php:137
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+#: functions.php:93
+msgid "Large"
+msgstr "Büyük"
+
+#: functions.php:92
+msgid "Comfortable"
+msgstr "Rahat"
+
+#: functions.php:91
+msgid "Default"
+msgstr "Varsayılan"
+
+#: functions.php:90
+msgid "Compact"
+msgstr "Sıkı"
+
+#: functions.php:89
+msgid "Small"
+msgstr "Küçük"
+
+#: functions.php:88
+msgid "Dark"
+msgstr "Koyu"
+
+#: functions.php:87
+msgid "Light"
+msgstr "Açık"
+
+#: functions.php:86
+msgid "System"
+msgstr "Sistem"
+
+#: functions.php:85
+msgid "Grey"
+msgstr "Gri"
+
+#: functions.php:84
+msgid "Colour"
+msgstr "Renk"
+
+#: functions.php:81
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: functions.php:80
+msgid "Mode"
+msgstr "Mod"
+
+#: functions.php:79
+msgid "Reading size"
+msgstr "Okuma boyutu"
+
+#: functions.php:78
+msgid "Colours"
+msgstr "Renkler"
+
+#: functions.php:77 functions.php:1784 functions.php:1789
+msgid "Focus mode"
+msgstr "Odak modu"
+
+#: functions.php:76
+msgid "Site"
+msgstr "Site"
+
+#: functions.php:75
+msgid "Paper"
+msgstr "Kâğıt"
+
+#: functions.php:74
+msgid "Night fire"
+msgstr "Gece ateşi"
+
+#: functions.php:73
+msgid "Ash blue"
+msgstr "Kül mavisi"
+
+#: functions.php:72
+msgid "Radar night"
+msgstr "Radar gecesi"
+
+#: functions.php:71
+msgid "Sun clay"
+msgstr "Güneş kili"
+
+#: functions.php:70
+msgid "Violet light"
+msgstr "Menekşe ışığı"
+
+#: functions.php:68
+msgid "Huge"
+msgstr "Çok büyük"
+
+#: functions.php:67
+msgid "Tiny"
+msgstr "Çok küçük"
+
+#: functions.php:66
+msgid "Quotes"
+msgstr "Alıntılar"
+
+#: functions.php:65 inc/post-actions.php:15
+msgid "Copied"
+msgstr "Kopyalandı"
+
+#: functions.php:64
+msgid "Close"
+msgstr "Kapat"
+
+#: functions.php:63
+msgid "Larger"
+msgstr "Daha büyük"
+
+#: functions.php:62
+msgid "Smaller"
+msgstr "Daha küçük"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Reading settings"
+msgstr "Okuma ayarları"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Design"
+msgstr "Tasarım"
+
+#: functions.php:48 patterns/hidden-sidebar.php:31
+msgid "More"
+msgstr "Daha fazla"
+
+#: style.css
+msgid "https://elmastudio.de/en/architrave/"
+msgstr "https://elmastudio.de/en/architrave/"
+
+#: style.css
+msgid "https://elmastudio.de"
+msgstr "https://elmastudio.de"
+
+#: style.css
+msgid "Elmastudio"
+msgstr "Elmastudio"
+
+#: inc/comments-mentions.php:141
+msgid "Pingbacks"
+msgstr "Geri bildirimler"
+
+#: functions.php:702
+msgid "Close menu"
+msgstr "Menüyü kapat"
+
+#: functions.php:703
+msgid "Close search"
+msgstr "Aramayı kapat"
+
+#: functions.php:766
+msgid "Press ⌘C"
+msgstr "⌘C tuşlarına basın"
+
+#: functions.php:768
+msgid "Code, scrollable"
+msgstr "Kod, kaydırılabilir"
+
+#: inc/post-ruler.php:78
+msgid "Post %s"
+msgstr "Yazı %s"

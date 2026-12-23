@@ -1,0 +1,96 @@
+
+.article-tail {
+	margin-block-start: var(--space-reading-section);
+}
+.related-list {
+	--arch-row-height: 48px;
+	--arch-row-inset: var(--space-4);
+	--arch-row-corner: 12px;
+	display: flex;
+	flex-direction: column;
+	font-family: var(--font-sans);
+	font-size: var(--text-base);
+	line-height: var(--text-base-line-height);
+	font-weight: var(--font-weight-body);
+	margin-inline: calc(-1 * var(--arch-row-inset));
+}
+.related-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-4);
+	min-height: var(--arch-row-height);
+	padding: 0 var(--arch-row-inset);
+	border-radius: var(--arch-row-corner);
+	color: inherit;
+	text-decoration: none;
+	transition: background-color var(--motion-duration-feedback)
+		var(--motion-easing-standard);
+}
+.related-row + .related-row {
+	background-image: linear-gradient(var(--border-subtle), var(--border-subtle));
+	background-size: calc(100% - 2 * var(--arch-row-inset))
+		var(--border-width-default);
+	background-position: center top;
+	background-repeat: no-repeat;
+}
+.related-row:focus-visible,
+.related-row:focus-visible + .related-row {
+	background-image: none;
+}
+@media (hover: hover) {
+	.related-row:hover,
+.related-row:hover + .related-row {
+		background-image: none;
+	}
+}
+@media (hover: hover) {
+	.related-row:hover {
+		background-color: var(--surface-hover);
+	}
+}
+.related-row:active {
+	background-color: var(--surface-selected);
+}
+.related-row-title {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: var(--text-primary);
+}
+.related-row-date {
+	flex: none;
+	color: var(--text-muted);
+	font-variant-numeric: var(--font-variant-numeric-tabular);
+}
+.related-list .related-row-title {
+	font-size: calc(var(--text-base) + 1px);
+}
+:root:is([data-ui-size], [data-ui-members]) .related-list .related-row-title {
+	font-size: max(var(--text-floor-ui), calc((var(--text-base) + 1px) * var(--ui-size-cards, var(--ui-size, 1))));
+}
+@media (max-width: 600px) {
+	.related-list .related-row-title {
+		overflow: visible;
+		text-overflow: clip;
+		white-space: normal;
+		text-wrap: balance;
+	}
+	.related-list .related-row {
+		padding-block: var(--space-3);
+	}
+}
+.article-tail .related-title {
+	display: flex;
+	align-items: center;
+	min-height: var(--space-6);
+	margin: 0;
+	padding-inline: 0;
+	font-family: var(--font-sans);
+	font-size: var(--text-base);
+	line-height: var(--text-base-line-height);
+	font-weight: var(--font-weight-semibold);
+	letter-spacing: normal;
+	color: var(--text-primary);
+}

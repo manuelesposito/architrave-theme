@@ -1,0 +1,35 @@
+
+.editor-styles-wrapper {
+	max-width: 860px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: var(--wp--preset--spacing--spacing-m);
+	padding-right: var(--wp--preset--spacing--spacing-m);
+}
+.editor-styles-wrapper .wp-block-post-title {
+	font-family: var(--wp--preset--font-family--font-sans);
+	font-size: var(--wp--preset--font-size--font-size-l);
+	font-weight: 700;
+	line-height: 1.1;
+	color: var(--wp--preset--color--text-primary);
+	margin-bottom: var(--wp--preset--spacing--spacing-s);
+}
+.editor-styles-wrapper a {
+	color: var(--wp--preset--color--text-primary);
+	text-decoration-line: underline;
+	text-underline-offset: var(--layout-link-underline-offset);
+	text-decoration-thickness: var(--layout-link-underline-thickness);
+}
+.editor-styles-wrapper .wp-block-quote p {
+	font-family: var(--wp--preset--font-family--font-serif);
+	font-size: var(--wp--preset--font-size--font-size-l);
+	line-height: 1.35;
+	color: var(--wp--preset--color--text-secondary);
+}
+.editor-styles-wrapper .wp-block-quote cite {
+	font-family: var(--wp--preset--font-family--font-serif);
+	font-style: italic;
+	font-size: var(--wp--preset--font-size--font-size-m);
+	line-height: 1.65;
+	color: var(--wp--preset--color--text-secondary);
+}

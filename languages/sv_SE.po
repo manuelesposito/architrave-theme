@@ -1,0 +1,662 @@
+# Swedish translations for the Architrave theme.
+# The compiled .mo beside this file is what WordPress reads; after editing
+# here, recompile with `python3 tools/compile-po.py languages/sv_SE.po languages/sv_SE.mo`.
+msgid ""
+msgstr ""
+"Project-Id-Version: Architrave\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: style.css
+msgid "A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page."
+msgstr "Ett blocktema för texter som läses till slutet. En stillsam sidopanel rymmer namnet, menyn och sökfältet, och varje artikel ligger på sitt eget blad, satt i typsnitt gjorda för långläsning. Läsarna väljer textstorlek och ljust eller mörkt, och ett fokusläge drar tillbaka kontrollerna medan de läser. Långa inlägg får en innehållsförteckning av sina rubriker, varje inläggsformat har sitt eget kort på bloggsidan, och en arkivsida listar alla inlägg per år. Kombinera det med det kostnadsfria tillägget Vibetiles för att göra designen till din egen: färger, typsnitt, storlekar och avstånd, ändrade direkt på sidan."
+
+#: style.css
+msgid "Architrave"
+msgstr "Architrave"
+
+#: functions.php:83
+msgid "Automatic"
+msgstr "Automatisk"
+
+#: functions.php:82
+msgid "Text size"
+msgstr "Textstorlek"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xl"
+msgstr "spacing/xl"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/l"
+msgstr "spacing/l"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/m"
+msgstr "spacing/m"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/s"
+msgstr "spacing/s"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xs"
+msgstr "spacing/xs"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Article title"
+msgstr "Artikelrubrik"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/l"
+msgstr "font-size/l"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section title"
+msgstr "Avsnittsrubrik"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/m"
+msgstr "font-size/m"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/s"
+msgstr "font-size/s"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr "Newsreader"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Font/Sans"
+msgstr "Font/Sans"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr "Accentkontrast"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Accent"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border strong"
+msgstr "Stark kant"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Kant"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface inverse"
+msgstr "Omvänd yta"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface selected"
+msgstr "Markerad yta"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cards"
+msgstr "Kort"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ground"
+msgstr "Bakgrund"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text subtle"
+msgstr "Diskret text"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft text"
+msgstr "Mjuk text"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text secondary"
+msgstr "Sekundär text"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "Text"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Papper"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr "Sida utan rubrik"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Archive"
+msgstr "Arkiv"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Sidfot"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Navigation"
+msgstr "Mobilnavigering"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "Sidopanel"
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "Sidopanel"
+
+#: patterns/hidden-rail-nav.php:18
+msgctxt "navigation label"
+msgid "Site"
+msgstr "Webbplats"
+
+#: patterns/hidden-rail-nav.php
+msgctxt "Pattern title"
+msgid "Site navigation"
+msgstr "Webbplatsnavigering"
+
+#: patterns/hidden-posts-search.php:40
+msgid "Nothing here matched that. Fewer words usually finds more, and it is worth checking the spelling."
+msgstr "Inget här matchade det. Färre ord hittar oftast mer, och det kan vara värt att kontrollera stavningen."
+
+#: patterns/hidden-posts-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr "Sökresultat"
+
+#: patterns/hidden-posts-index.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "Senaste inläggen"
+
+#: patterns/hidden-posts-archive.php:42
+msgid "Nothing has been filed here yet."
+msgstr "Ingenting har arkiverats här ännu."
+
+#: patterns/hidden-posts-archive.php:36 patterns/hidden-posts-index.php:36
+#: patterns/hidden-posts-search.php:34
+msgid "Next"
+msgstr "Nästa"
+
+#: patterns/hidden-posts-archive.php:34 patterns/hidden-posts-index.php:34
+#: patterns/hidden-posts-search.php:32
+msgid "Previous"
+msgstr "Föregående"
+
+#: patterns/hidden-posts-archive.php:28 patterns/hidden-posts-index.php:28
+#: patterns/hidden-posts-search.php:26
+msgid "Read more"
+msgstr "Läs mer"
+
+#: patterns/hidden-posts-archive.php
+msgctxt "Pattern title"
+msgid "Archive posts"
+msgstr "Arkivinlägg"
+
+#: patterns/hidden-mobile-nav.php:22
+msgid "Open menu"
+msgstr "Öppna menyn"
+
+#: patterns/hidden-mobile-nav.php
+msgctxt "Pattern title"
+msgid "Phone navigation"
+msgstr "Telefonnavigering"
+
+#: patterns/hidden-404.php:30
+msgid "Back to the blog"
+msgstr "Tillbaka till bloggen"
+
+#: patterns/hidden-404.php:27 patterns/hidden-mobile-nav.php:18
+#: patterns/hidden-mobile-nav.php:35 patterns/hidden-posts-archive.php:45
+#: patterns/hidden-posts-search.php:43 patterns/hidden-rail-nav.php:13
+msgid "Search"
+msgstr "Sök"
+
+#: patterns/hidden-404.php:24
+msgid "The page may have moved, or the address may have a typo in it. Searching usually finds it faster than guessing."
+msgstr "Sidan kan ha flyttats, eller så har adressen ett stavfel. Att söka hittar den oftast snabbare än att gissa."
+
+#: patterns/hidden-404.php:18
+msgid "Page not found"
+msgstr "Sidan hittades inte"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Sidan hittades inte"
+
+#: inc/post-tags.php:10
+msgid "Tags:"
+msgstr "Etiketter:"
+
+#: inc/post-sections.php:153
+msgid "Show the sections of this article"
+msgstr "Visa avsnitten i den här artikeln"
+
+#: inc/post-ruler.php:42
+msgid "%s posts"
+msgstr "%s inlägg"
+
+#: inc/post-ruler.php:38
+msgid "The years on this page"
+msgstr "Åren på den här sidan"
+
+#: inc/post-ruler.php:37
+msgid "The posts on this page"
+msgstr "Inläggen på den här sidan"
+
+#: inc/post-neighbours.php:47
+msgid "More posts"
+msgstr "Fler inlägg"
+
+#: inc/post-neighbours.php:17
+msgid "Next post"
+msgstr "Nästa inlägg"
+
+#: inc/post-neighbours.php:15
+msgid "Previous post"
+msgstr "Föregående inlägg"
+
+#: inc/post-actions.php:89
+msgid "by %s"
+msgstr "av %s"
+
+#: inc/post-actions.php:50
+msgid "Newer post"
+msgstr "Nyare inlägg"
+
+#: inc/post-actions.php:49
+msgid "Older post"
+msgstr "Äldre inlägg"
+
+#: inc/post-actions.php:41
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/post-actions.php:19 inc/post-actions.php:24
+msgid "Copy URL"
+msgstr "Kopiera URL"
+
+#: inc/post-actions.php:16
+msgid "Could not copy"
+msgstr "Kunde inte kopiera"
+
+#: inc/page-updated.php:28
+msgid "Last updated %s"
+msgstr "Senast uppdaterad %s"
+
+#: inc/gallery-card.php:64
+msgid "%1$s more picture in %2$s"
+msgid_plural "%1$s more pictures in %2$s"
+msgstr[0] "%1$s bild till i %2$s"
+msgstr[1] "%1$s bilder till i %2$s"
+
+#: inc/frame.php:133
+msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
+msgstr "Drar in webbplatsen från fönstrets kant och lyfter läskolumnen på en egen yta. Kolumnen rullar i stället för fönstret. Stäng av detta om rullning eller hopp till en rubrik inte fungerar som det ska."
+
+#: inc/frame.php:132
+msgid "Frame the page"
+msgstr "Rama in sidan"
+
+#: inc/frame.php:111
+msgid "Layout"
+msgstr "Layout"
+
+#: inc/frame.php:56
+msgid "© %1$s %2$s. Theme: %3$s"
+msgstr "© %1$s %2$s. Tema: %3$s"
+
+#: inc/comments-side.php:81
+msgid "Collapse comments"
+msgstr "Fäll ihop kommentarer"
+
+#: inc/comments-side.php:71
+msgid "Comments"
+msgstr "Kommentarer"
+
+#: inc/comments-side.php:47 inc/comments-side.php:49
+msgid "Comments closed"
+msgstr "Kommentarer stängda"
+
+#: inc/comments-side.php:23
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s kommentar"
+msgstr[1] "%s kommentarer"
+
+#: inc/comments-fold.php:42
+msgid "Hide comments"
+msgstr "Dölj kommentarer"
+
+#: inc/comments-fold.php:41
+msgid "Hide comment form"
+msgstr "Dölj kommentarsformuläret"
+
+#: inc/comments-fold.php:13 inc/comments-side.php:56
+msgid "Show %s comment"
+msgid_plural "Show %s comments"
+msgstr[0] "Visa %s kommentar"
+msgstr[1] "Visa %s kommentarer"
+
+#: inc/comments-fold.php:9 inc/comments-side.php:53 inc/post-actions.php:61
+msgid "Leave a comment"
+msgstr "Lämna en kommentar"
+
+#: functions.php:1928
+msgid "All posts"
+msgstr "Alla inlägg"
+
+#: functions.php:1918
+msgctxt "archive page slug"
+msgid "archive"
+msgstr "arkiv"
+
+#: functions.php:1853
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "Spara mitt namn, min e-postadress och webbplats i denna webbläsare till nästa gång jag skriver en kommentar."
+
+#: functions.php:1789
+msgid "Exit focus mode"
+msgstr "Avsluta fokusläge"
+
+#: functions.php:1773 functions.php:1777 inc/post-sections.php:147
+#: inc/post-sections.php:148
+msgid "Contents"
+msgstr "Innehåll"
+
+#: functions.php:1723 functions.php:1726
+msgid "Language"
+msgstr "Språk"
+
+#: functions.php:1640
+msgid "Expand sidebar"
+msgstr "Fäll ut sidopanelen"
+
+#: functions.php:1639
+msgid "Collapse sidebar"
+msgstr "Fäll ihop sidopanelen"
+
+#: functions.php:1530
+msgid "Only you can see this until it is approved."
+msgstr "Bara du kan se detta tills det har godkänts."
+
+#: functions.php:1472
+msgid "Replying to %s"
+msgstr "Svar till %s"
+
+#: functions.php:1444
+msgid "Awaiting approval"
+msgstr "Inväntar godkännande"
+
+#: functions.php:1424
+msgid "Author"
+msgstr "Författare"
+
+#: functions.php:1394
+msgid "comment"
+msgstr "kommentar"
+
+#: functions.php:1394 inc/post-actions.php:67
+msgid "comments"
+msgstr "kommentarer"
+
+#: functions.php:1386 inc/comments-side.php:19
+msgid "No comments yet"
+msgstr "Inga kommentarer ännu"
+
+#: functions.php:1317
+msgid "Anonymous"
+msgstr "Anonym"
+
+#: functions.php:1193 functions.php:1200
+msgid "Copy code"
+msgstr "Kopiera kod"
+
+#: functions.php:1180
+msgid "Show fewer lines"
+msgstr "Visa färre rader"
+
+#: functions.php:1179
+msgid "Show all %d lines"
+msgstr "Visa alla %d rader"
+
+#: functions.php:720
+msgid "No posts yet."
+msgstr "Inga inlägg ännu."
+
+#: functions.php:592
+msgid "Lead"
+msgstr "Ingress"
+
+#: functions.php:538 inc/post-ruler.php:40
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s inlägg"
+msgstr[1] "%s inlägg"
+
+#: functions.php:527
+msgid "No results"
+msgstr "Inga resultat"
+
+#: functions.php:526
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s resultat"
+msgstr[1] "%s resultat"
+
+#: functions.php:466
+msgid "Submit"
+msgstr "Skicka"
+
+#: functions.php:265
+msgid "Show %d pictures"
+msgstr "Visa %d bilder"
+
+#: functions.php:263
+msgid "Show picture"
+msgstr "Visa bild"
+
+#: functions.php:137
+msgid "Skip to content"
+msgstr "Hoppa till innehåll"
+
+#: functions.php:93
+msgid "Large"
+msgstr "Stor"
+
+#: functions.php:92
+msgid "Comfortable"
+msgstr "Luftig"
+
+#: functions.php:91
+msgid "Default"
+msgstr "Standard"
+
+#: functions.php:90
+msgid "Compact"
+msgstr "Kompakt"
+
+#: functions.php:89
+msgid "Small"
+msgstr "Liten"
+
+#: functions.php:88
+msgid "Dark"
+msgstr "Mörkt"
+
+#: functions.php:87
+msgid "Light"
+msgstr "Ljust"
+
+#: functions.php:86
+msgid "System"
+msgstr "System"
+
+#: functions.php:85
+msgid "Grey"
+msgstr "Grå"
+
+#: functions.php:84
+msgid "Colour"
+msgstr "Färg"
+
+#: functions.php:81
+msgid "Appearance"
+msgstr "Utseende"
+
+#: functions.php:80
+msgid "Mode"
+msgstr "Läge"
+
+#: functions.php:79
+msgid "Reading size"
+msgstr "Lässtorlek"
+
+#: functions.php:78
+msgid "Colours"
+msgstr "Färger"
+
+#: functions.php:77 functions.php:1784 functions.php:1789
+msgid "Focus mode"
+msgstr "Fokusläge"
+
+#: functions.php:76
+msgid "Site"
+msgstr "Webbplats"
+
+#: functions.php:75
+msgid "Paper"
+msgstr "Papper"
+
+#: functions.php:74
+msgid "Night fire"
+msgstr "Natteld"
+
+#: functions.php:73
+msgid "Ash blue"
+msgstr "Askblå"
+
+#: functions.php:72
+msgid "Radar night"
+msgstr "Radarnatt"
+
+#: functions.php:71
+msgid "Sun clay"
+msgstr "Sollera"
+
+#: functions.php:70
+msgid "Violet light"
+msgstr "Violett ljus"
+
+#: functions.php:68
+msgid "Huge"
+msgstr "Jättestor"
+
+#: functions.php:67
+msgid "Tiny"
+msgstr "Pytteliten"
+
+#: functions.php:66
+msgid "Quotes"
+msgstr "Citat"
+
+#: functions.php:65 inc/post-actions.php:15
+msgid "Copied"
+msgstr "Kopierat"
+
+#: functions.php:64
+msgid "Close"
+msgstr "Stäng"
+
+#: functions.php:63
+msgid "Larger"
+msgstr "Större"
+
+#: functions.php:62
+msgid "Smaller"
+msgstr "Mindre"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Reading settings"
+msgstr "Läsinställningar"
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Design"
+msgstr "Design"
+
+#: functions.php:48 patterns/hidden-sidebar.php:31
+msgid "More"
+msgstr "Mer"
+
+#: style.css
+msgid "https://elmastudio.de/en/architrave/"
+msgstr "https://elmastudio.de/en/architrave/"
+
+#: style.css
+msgid "https://elmastudio.de"
+msgstr "https://elmastudio.de"
+
+#: style.css
+msgid "Elmastudio"
+msgstr "Elmastudio"
+
+#: inc/comments-mentions.php:141
+msgid "Pingbacks"
+msgstr "Pingbackar"
+
+#: functions.php:702
+msgid "Close menu"
+msgstr "Stäng menyn"
+
+#: functions.php:703
+msgid "Close search"
+msgstr "Stäng sökningen"
+
+#: functions.php:766
+msgid "Press ⌘C"
+msgstr "Tryck på ⌘C"
+
+#: functions.php:768
+msgid "Code, scrollable"
+msgstr "Kod, rullningsbar"
+
+#: inc/post-ruler.php:78
+msgid "Post %s"
+msgstr "Inlägg %s"

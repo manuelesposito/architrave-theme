@@ -1,0 +1,10 @@
+
+:root {
+	--text-article-title: clamp(45.2px, calc(24.658px + 6.006cqi), 64px);
+	--text-article-h1: clamp(33.2px, calc(21.399px + 3.45cqi), 44px);
+	--text-article-h2: clamp(28.4px, calc(20.096px + 2.428cqi), 36px);
+	--text-article-h3: clamp(26px, calc(19.444px + 1.917cqi), 32px);
+	--text-article-h4: clamp(23.6px, calc(18.792px + 1.406cqi), 28px);
+	--text-article-h5: clamp(22.4px, calc(18.466px + 1.15cqi), 26px);
+	--text-article-h6: clamp(21.2px, calc(18.141px + 0.895cqi), 24px);
+}

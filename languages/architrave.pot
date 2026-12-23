@@ -1,0 +1,730 @@
+# Architrave theme strings, for translators.
+# The compiled .mo beside this file is what WordPress reads; after editing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Architrave\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Description of the theme
+#: style.css
+msgid "A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page."
+msgstr ""
+
+#. Theme Name of the theme
+#: style.css
+msgid "Architrave"
+msgstr ""
+
+#: functions.php:83
+msgid "Automatic"
+msgstr ""
+
+#: functions.php:82
+msgid "Text size"
+msgstr ""
+
+#: functions.php:226
+msgid "Top bar"
+msgstr ""
+
+#: functions.php:227
+msgid "Hide on scroll"
+msgstr ""
+
+#: functions.php:228
+msgid "Always show"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xl"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/l"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/m"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/s"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "spacing/xs"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Article title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/l"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/m"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "font-size/s"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Newsreader"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Font/Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border strong"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface inverse"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface selected"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cards"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ground"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text subtle"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page, no title"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Archive"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile Navigation"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/hidden-sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/hidden-rail-nav.php:18
+msgctxt "navigation label"
+msgid "Site"
+msgstr ""
+
+#: patterns/hidden-rail-nav.php
+msgctxt "Pattern title"
+msgid "Site navigation"
+msgstr ""
+
+#: patterns/hidden-posts-search.php:40
+msgid "Nothing here matched that. Fewer words usually finds more, and it is worth checking the spelling."
+msgstr ""
+
+#: patterns/hidden-posts-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr ""
+
+#: patterns/hidden-posts-index.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr ""
+
+#: patterns/hidden-posts-archive.php:42
+msgid "Nothing has been filed here yet."
+msgstr ""
+
+#: patterns/hidden-posts-archive.php:36 patterns/hidden-posts-index.php:36
+#: patterns/hidden-posts-search.php:34
+msgid "Next"
+msgstr ""
+
+#: patterns/hidden-posts-archive.php:34 patterns/hidden-posts-index.php:34
+#: patterns/hidden-posts-search.php:32
+msgid "Previous"
+msgstr ""
+
+#: patterns/hidden-posts-archive.php:28 patterns/hidden-posts-index.php:28
+#: patterns/hidden-posts-search.php:26
+msgid "Read more"
+msgstr ""
+
+#: patterns/hidden-posts-archive.php
+msgctxt "Pattern title"
+msgid "Archive posts"
+msgstr ""
+
+#: patterns/hidden-mobile-nav.php:22
+msgid "Open menu"
+msgstr ""
+
+#: patterns/hidden-mobile-nav.php
+msgctxt "Pattern title"
+msgid "Phone navigation"
+msgstr ""
+
+#: patterns/hidden-404.php:30
+msgid "Back to the blog"
+msgstr ""
+
+#: patterns/hidden-404.php:27 patterns/hidden-mobile-nav.php:18
+#: patterns/hidden-mobile-nav.php:35 patterns/hidden-posts-archive.php:45
+#: patterns/hidden-posts-search.php:43 patterns/hidden-rail-nav.php:13
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php:24
+msgid "The page may have moved, or the address may have a typo in it. Searching usually finds it faster than guessing."
+msgstr ""
+
+#: patterns/hidden-404.php:18
+msgid "Page not found"
+msgstr ""
+
+#: patterns/hidden-404.php:20
+msgid "Error 404"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#. translators: label before a post's list of tags, followed by the tags.
+#: inc/post-tags.php:10
+msgid "Tags:"
+msgstr ""
+
+#: inc/post-sections.php:153
+msgid "Show the sections of this article"
+msgstr ""
+
+#. translators: %s: number of posts in one year of the archive.
+#: inc/post-ruler.php:42
+msgid "%s posts"
+msgstr ""
+
+#: inc/post-ruler.php:38
+msgid "The years on this page"
+msgstr ""
+
+#: inc/post-ruler.php:37
+msgid "The posts on this page"
+msgstr ""
+
+#. translators: name of the navigation to the previous and next post, read by
+#. screen readers.
+#: inc/post-neighbours.php:47
+msgid "More posts"
+msgstr ""
+
+#. translators: small line on the card that links to the newer post, above its
+#. title.
+#: inc/post-neighbours.php:17
+msgid "Next post"
+msgstr ""
+
+#. translators: small line on the card that links to the older post, above its
+#. title.
+#: inc/post-neighbours.php:15
+msgid "Previous post"
+msgstr ""
+
+#. translators: %s: the writer's name.
+#: inc/post-actions.php:89
+msgid "by %s"
+msgstr ""
+
+#: inc/post-actions.php:50
+msgid "Newer post"
+msgstr ""
+
+#: inc/post-actions.php:49
+msgid "Older post"
+msgstr ""
+
+#. translators: 1: "Older post" or "Newer post", 2: the post's title.
+#: inc/post-actions.php:41
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: inc/post-actions.php:19 inc/post-actions.php:24
+msgid "Copy URL"
+msgstr ""
+
+#: inc/post-actions.php:16
+msgid "Could not copy"
+msgstr ""
+
+#. translators: %s: the date the page was last edited.
+#: inc/page-updated.php:28
+msgid "Last updated %s"
+msgstr ""
+
+#. translators: 1: number of pictures not shown, 2: post title
+#: inc/gallery-card.php:64
+msgid "%1$s more picture in %2$s"
+msgid_plural "%1$s more pictures in %2$s"
+
+#: inc/frame.php:133
+msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
+msgstr ""
+
+#: inc/frame.php:132
+msgid "Frame the page"
+msgstr ""
+
+#: inc/frame.php:111
+msgid "Layout"
+msgstr ""
+
+#. translators: 1: site name, 2: year, 3: theme name.
+#: inc/frame.php:56
+msgid "© %1$s %2$s. Theme: %3$s"
+msgstr ""
+
+#: inc/comments-side.php:81
+msgid "Collapse comments"
+msgstr ""
+
+#: inc/comments-side.php:71
+msgid "Comments"
+msgstr ""
+
+#: inc/comments-side.php:47 inc/comments-side.php:49
+msgid "Comments closed"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: inc/comments-side.php:23
+msgid "%s comment"
+msgid_plural "%s comments"
+
+#: inc/comments-fold.php:42
+msgid "Hide comments"
+msgstr ""
+
+#: inc/comments-fold.php:41
+msgid "Hide comment form"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: inc/comments-fold.php:13 inc/comments-side.php:56
+msgid "Show %s comment"
+msgid_plural "Show %s comments"
+
+#: inc/comments-fold.php:9 inc/comments-side.php:53 inc/post-actions.php:61
+msgid "Leave a comment"
+msgstr ""
+
+#: functions.php:1928
+msgid "All posts"
+msgstr ""
+
+#. translators: the archive page's slug, as it appears in the URL.
+#: functions.php:1918
+msgctxt "archive page slug"
+msgid "archive"
+msgstr ""
+
+#: functions.php:1853
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr ""
+
+#: functions.php:1789
+msgid "Exit focus mode"
+msgstr ""
+
+#: functions.php:1773 functions.php:1777 inc/post-sections.php:147
+#: inc/post-sections.php:148
+msgid "Contents"
+msgstr ""
+
+#: functions.php:1723 functions.php:1726
+msgid "Language"
+msgstr ""
+
+#: functions.php:1640
+msgid "Expand sidebar"
+msgstr ""
+
+#: functions.php:1639
+msgid "Collapse sidebar"
+msgstr ""
+
+#: functions.php
+msgid "Hide navigation"
+msgstr ""
+
+#: functions.php
+msgid "Show navigation"
+msgstr ""
+
+#: functions.php:1530
+msgid "Only you can see this until it is approved."
+msgstr ""
+
+#. translators: %s: the name of the person being replied to.
+#: functions.php:1472
+msgid "Replying to %s"
+msgstr ""
+
+#: functions.php:1444
+msgid "Awaiting approval"
+msgstr ""
+
+#: functions.php:1424
+msgid "Author"
+msgstr ""
+
+#: functions.php:1394
+msgid "comment"
+msgstr ""
+
+#: functions.php:1394 inc/post-actions.php:67
+msgid "comments"
+msgstr ""
+
+#: functions.php:1386 inc/comments-side.php:19
+msgid "No comments yet"
+msgstr ""
+
+#: functions.php:1317
+msgid "Anonymous"
+msgstr ""
+
+#: functions.php:1193 functions.php:1200
+msgid "Copy code"
+msgstr ""
+
+#: functions.php:1180
+msgid "Show fewer lines"
+msgstr ""
+
+#. translators: %d is the total number of lines in the code block.
+#: functions.php:1179
+msgid "Show all %d lines"
+msgstr ""
+
+#: functions.php:972
+msgid "Pinned"
+msgstr ""
+
+#: functions.php:720
+msgid "No posts yet."
+msgstr ""
+
+#: functions.php:592
+msgid "Lead"
+msgstr ""
+
+#. translators: %s: number of posts in an archive.
+#. translators: %s: number of posts in one year of the archive.
+#: functions.php:538 inc/post-ruler.php:40
+msgid "%s post"
+msgid_plural "%s posts"
+
+#: functions.php:527
+msgid "No results"
+msgstr ""
+
+#. translators: %s: number of search results.
+#: functions.php:526
+msgid "%s result"
+msgid_plural "%s results"
+
+#: functions.php:466
+msgid "Submit"
+msgstr ""
+
+#. translators: %d: number of pictures in a gallery
+#: functions.php:265
+msgid "Show %d pictures"
+msgstr ""
+
+#: functions.php:263
+msgid "Show picture"
+msgstr ""
+
+#: functions.php:137
+msgid "Skip to content"
+msgstr ""
+
+#: functions.php:93
+msgid "Large"
+msgstr ""
+
+#: functions.php:92
+msgid "Comfortable"
+msgstr ""
+
+#: functions.php:91
+msgid "Default"
+msgstr ""
+
+#: functions.php:90
+msgid "Compact"
+msgstr ""
+
+#: functions.php:89
+msgid "Small"
+msgstr ""
+
+#: functions.php:88
+msgid "Dark"
+msgstr ""
+
+#: functions.php:87
+msgid "Light"
+msgstr ""
+
+#: functions.php:86
+msgid "System"
+msgstr ""
+
+#: functions.php:85
+msgid "Grey"
+msgstr ""
+
+#: functions.php:84
+msgid "Colour"
+msgstr ""
+
+#: functions.php:81
+msgid "Appearance"
+msgstr ""
+
+#: functions.php:80
+msgid "Mode"
+msgstr ""
+
+#: functions.php:79
+msgid "Reading size"
+msgstr ""
+
+#: functions.php:78
+msgid "Colours"
+msgstr ""
+
+#: functions.php:77 functions.php:1784 functions.php:1789
+msgid "Focus mode"
+msgstr ""
+
+#: functions.php:76
+msgid "Site"
+msgstr ""
+
+#: functions.php:75
+msgid "Paper"
+msgstr ""
+
+#: functions.php:74
+msgid "Night fire"
+msgstr ""
+
+#: functions.php:73
+msgid "Ash blue"
+msgstr ""
+
+#: functions.php:72
+msgid "Radar night"
+msgstr ""
+
+#: functions.php:71
+msgid "Sun clay"
+msgstr ""
+
+#: functions.php:70
+msgid "Violet light"
+msgstr ""
+
+#: functions.php:68
+msgid "Huge"
+msgstr ""
+
+#: functions.php:67
+msgid "Tiny"
+msgstr ""
+
+#: functions.php:66
+msgid "Quotes"
+msgstr ""
+
+#: functions.php:65 inc/post-actions.php:15
+msgid "Copied"
+msgstr ""
+
+#: functions.php:64
+msgid "Close"
+msgstr ""
+
+#: functions.php:63
+msgid "Larger"
+msgstr ""
+
+#: functions.php:62
+msgid "Smaller"
+msgstr ""
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Reading settings"
+msgstr ""
+
+#: functions.php:60 functions.php:1735 functions.php:1739
+msgid "Design"
+msgstr ""
+
+#: functions.php:48 patterns/hidden-sidebar.php:31
+msgid "More"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://elmastudio.de/en/architrave/"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://elmastudio.de"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Elmastudio"
+msgstr ""
+
+#. Heading over the list of pages that link to this post
+#: inc/comments-mentions.php:141
+msgid "Pingbacks"
+msgstr ""
+
+#: functions.php:702
+msgid "Close menu"
+msgstr ""
+
+#: functions.php:703
+msgid "Close search"
+msgstr ""
+
+#. translators: ⌘C is the copy shortcut. Shown when the browser refused to copy the code.
+#: functions.php:766
+msgid "Press ⌘C"
+msgstr ""
+
+#. translators: the accessible name of a code block that scrolls sideways.
+#: functions.php:768
+msgid "Code, scrollable"
+msgstr ""
+
+#. translators: %s: the position of a post without a title in the list, counted from 1.
+#: inc/post-ruler.php:78
+msgid "Post %s"
+msgstr ""
+
+#. translators: name of the small button with three dots on a previous or next
+#. post card; it opens a short summary of that post.
+#: inc/post-neighbours.php:65
+msgid "Show a summary"
+msgstr ""
+
+#. translators: button under the summary on a previous or next post card.
+#: inc/post-neighbours.php:74
+msgid "View post"
+msgstr ""
+
+#. The heading over the related posts at an article's end.
+#: inc/jetpack-related-posts.php:225
+msgid "Related posts"
+msgstr ""
+
+#: functions.php
+msgid "Reset text size"
+msgstr ""
