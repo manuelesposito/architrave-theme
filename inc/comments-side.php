@@ -2,11 +2,28 @@
 
 defined( 'ABSPATH' ) || exit;
 
+function architrave_template_has_comments() {
+	if ( ! architrave_comments_shown() ) {
+		return false;
+	}
+	global $_wp_current_template_content;
+	$template = is_string( $_wp_current_template_content ) ? $_wp_current_template_content : '';
+	if ( '' === $template || preg_match( '/<!-- wp:(?:post-)?comments[\s-]/', $template ) ) {
+		return true;
+	}
+	$own = preg_replace( '/<!-- wp:template-part \{[^>]*"slug":"(?:sidebar|mobile-nav|credit)"[^>]*\/-->/', '', $template );
+	return (bool) preg_match( '/<!-- wp:(?:template-part|pattern|block)\s/', $own );
+}
+
 function architrave_comments_side_enabled() {
 	if ( ! function_exists( 'architrave_frame_enabled' ) || ! architrave_frame_enabled() ) {
 		return false;
 	}
 	if ( ! is_singular() ) {
+		return false;
+	}
+
+	if ( ! architrave_template_has_comments() ) {
 		return false;
 	}
 
@@ -36,18 +53,8 @@ function architrave_comments_side_shell( $content, $block ) {
 
 	$count = (int) get_comments_number();
 
-	$closed = ! comments_open();
-	if ( $closed && $count < 1 ) {
-
-		if ( ! is_singular( 'post' ) ) {
-			return $content;
-		}
-		return $content
-			. '<span class="comments-open quire-surface">'
-			. '<span class="quire-button ghost comments-closed-mark" title="' . esc_attr__( 'Comments closed', 'architrave' ) . '">'
-			. architrave_icon( 'message-circle-off' )
-			. '<span>' . esc_html__( 'Comments closed', 'architrave' ) . '</span>'
-			. '</span></span>';
+	if ( ! comments_open() && $count < 1 ) {
+		return $content;
 	}
 	$open_label = $count < 1
 		? __( 'Leave a comment', 'architrave' )

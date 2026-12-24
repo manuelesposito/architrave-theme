@@ -14,6 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<!-- wp:group {"tagName":"article","className":"post-card","layout":{"type":"default"}} -->
 	<article class="wp-block-group post-card"><!-- wp:post-title {"isLink":true,"style":{"typography":{"lineHeight":"1.12"},"spacing":{"margin":{"top":"0px","bottom":"0px"}}},"textColor":"text-primary","fontSize":"font-size-xl","fontFamily":"font-serif"} /-->
 
+	<?php  ?>
 	<!-- wp:post-terms {"term":"category","separator":"·","className":"post-kicker","textColor":"text-primary","fontFamily":"font-serif"} /-->
 
 	<!-- wp:post-date {"format":"j F Y","isLink":true,"className":"post-meta","metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"textColor":"text-muted","fontFamily":"font-sans"} /-->

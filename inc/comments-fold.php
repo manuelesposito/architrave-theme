@@ -23,6 +23,10 @@ function architrave_comments_fold( $block_content, $block ) {
 		return $block_content;
 	}
 
+	if ( ! architrave_comments_shown() ) {
+		return '';
+	}
+
 	$count = (int) get_comments_number();
 	if ( ! comments_open() && $count < 1 ) {
 		return $block_content;

@@ -9,8 +9,53 @@
 		},
 		{
 			"name": "mobile-nav",
-			"title": "Mobile Navigation",
+			"title": "Phone menu",
 			"area": "header"
+		},
+		{
+			"name": "rail-nav",
+			"title": "Navigation",
+			"area": "uncategorized"
+		},
+		{
+			"name": "more-nav",
+			"title": "More menu",
+			"area": "uncategorized"
+		},
+		{
+			"name": "credit",
+			"title": "Credit line",
+			"area": "footer"
+		},
+		{
+			"name": "post-format-aside",
+			"title": "Post card: aside",
+			"area": "uncategorized"
+		},
+		{
+			"name": "post-format-gallery",
+			"title": "Post card: gallery",
+			"area": "uncategorized"
+		},
+		{
+			"name": "post-format-image",
+			"title": "Post card: image",
+			"area": "uncategorized"
+		},
+		{
+			"name": "post-format-link",
+			"title": "Post card: link",
+			"area": "uncategorized"
+		},
+		{
+			"name": "post-format-quote",
+			"title": "Post card: quote",
+			"area": "uncategorized"
+		},
+		{
+			"name": "post-format-status",
+			"title": "Post card: status",
+			"area": "uncategorized"
 		}
 	],
 	"customTemplates": [

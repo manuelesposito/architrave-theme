@@ -38,6 +38,21 @@ Yes. All text is translatable. Translations for German, French, Spanish, Italian
 
 == Changelog ==
 
+= 1.7.0 =
+
+* New under Appearance > Architrave: show or hide the search, Settings, the share buttons, comments, the Contents button, the focus button, the author, the previous and next post, and Jetpack's related posts. Hiding comments deletes nothing.
+* New under Appearance > Architrave: the site title in the menu's font or the post titles' font, in three sizes. It no longer gets a background when you point at it.
+* The frame's switch moved from the Customizer to Appearance > Architrave. Your choice is kept.
+* New under Appearance > Architrave: readers see light, dark, or follow their system.
+* The templates in the Site Editor look like the site.
+* The credit line is a part you can edit: Appearance > Editor > Patterns > Credit line. If you saved your own version of a template before, add the part "Credit line" to it.
+* Search and Settings share one line where the More menu is empty.
+* No struck-through comment icon where comments are closed.
+
+= 1.6.14 =
+
+* Faster on slow phones: two scripts no longer make the browser work out the whole page again while it loads.
+
 = 1.6.13 =
 
 * Focus mode: the navigation comes back when you end it in a new tab.

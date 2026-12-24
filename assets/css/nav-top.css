@@ -665,16 +665,6 @@
 		text-decoration: none;
 		transition: background-color var(--motion-duration-fast) var(--motion-easing-fade, ease-out);
 	}
-	@media (hover: hover) {
-		html:root body:is(.nav-top, .nav-bottom).has-frame .sidebar-logo-section .wp-block-site-title a:hover {
-			background: var(--surface-hover);
-			color: var(--text-primary);
-			opacity: 1;
-		}
-	}
-	html:root body:is(.nav-top, .nav-bottom).has-frame .sidebar-logo-section .wp-block-site-title a:active {
-		background: var(--surface-pressed);
-	}
 }
 @media (min-width: 1010px) {
 	html:root[data-rail-collapsed] body:is(.nav-top, .nav-bottom).has-frame .sidebar-logo-section {
@@ -797,6 +787,15 @@
 		margin-inline-start: 0;
 	}
 	html:root body.nav-search-start:is(.nav-top, .nav-bottom).has-frame .sidebar-column .nav-end > .rail-foot {
+		margin-inline-start: var(--bar-end-pad, 0px);
+	}
+}
+@media (min-width: 1010px) {
+	html:root body:is(.nav-top, .nav-bottom).has-frame .sidebar-column .rail-foot.has-search > .sidebar-search {
+		order: 0;
+		margin-inline-start: 0;
+	}
+	html:root body:is(.nav-top, .nav-bottom).has-frame .sidebar-column .nav-end > .rail-foot.has-search {
 		margin-inline-start: var(--bar-end-pad, 0px);
 	}
 }

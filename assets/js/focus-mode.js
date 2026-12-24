@@ -8,6 +8,7 @@
 	
 	var FOCUS_KEY = 'architrave-focus', FOCUS_RESTORE = 'architrave-focus-restore', FOCUS_RAIL = 'architrave-focus-rail';
 	function focusOn() {
+		if (window.architraveNoFocus) return false; 
 		try { return localStorage.getItem(FOCUS_KEY) === 'on'; } catch (e) { return false; }
 	}
 	function applyFocus() {

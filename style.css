@@ -2,7 +2,7 @@
 Theme Name:  Architrave
 Description: A block theme for writing that people read to the end. A quiet sidebar holds the name, the menu and the search, and every article sits on its own sheet in type made for long reading. Readers choose the text size and light or dark, and a focus mode steps the controls back while they read. Long posts get a contents list from their headings, each post format has its own card on the blog page, and an archive page lists every post by year. Pair it with the free Vibetiles plugin to make the design your own: colours, fonts, sizes and spacing, changed live on the page.
 Theme URI:   https://elmastudio.de/en/architrave/
-Version:     1.6.13
+Version:     1.7.0
 Author:      Elmastudio
 Author URI:  https://elmastudio.de
 License:     GNU General Public License v2 or later
@@ -715,7 +715,10 @@ nav.index-pagination {
 .rail-foot > :not(.rail-more-trigger, .rail-foot-design, .rail-more-menu, .rail-promo) {
 	grid-column: 1 / -1;
 }
-body.has-frame.rail-more-may-leave .sidebar-column .rail-foot:not(:has(> #rail-more-menu :is(.wp-block-template-part, .rail-more-language-region) :is(a[href], button, input, select))) > :is(.rail-more-trigger, .rail-more-menu) {
+body.has-frame .sidebar-column .rail-foot.no-more > :is(.rail-more-trigger, .rail-more-menu), body.settings-hidden .sidebar-column .rail-foot.no-more > :is(.rail-more-trigger, .rail-more-menu) {
+	display: none;
+}
+html:root body.has-frame.has-frame .sidebar-column .nav-end > .rail-foot.is-empty {
 	display: none;
 }
 .rail-foot > .rail-foot-design > .paper-stack-btn {
@@ -1164,6 +1167,11 @@ body.has-logo-party .sidebar-logo-section .has-stencil-logo a:focus-visible {
 .wp-block-site-title a {
 	text-decoration: none;
 }
+.wp-block-site-title .quire-masthead:is(:hover, :active) {
+	background: none;
+	color: var(--text-primary);
+	opacity: 1;
+}
 .sidebar-logo-section {
 	padding-inline: 0;
 	display: flex;
@@ -1423,16 +1431,6 @@ body.has-frame {
 		border-radius: var(--radius-control);
 		transition: color var(--motion-duration-feedback)
 		var(--motion-easing-standard);
-	}
-	body.has-frame .sidebar-logo-section .quire-masthead:active {
-		background: none;
-		color: var(--text-secondary);
-	}
-	@media (hover: hover) {
-		body.has-frame .sidebar-logo-section .quire-masthead:hover {
-			background: none;
-			color: var(--text-secondary);
-		}
 	}
 	body.has-frame
 		.wp-block-columns:has(> .wp-block-template-part .sidebar-column) {
@@ -2910,7 +2908,7 @@ body img:not(.emoji, .wp-smiley):not(:where(.reading-panel *, #wpadminbar *)) {
 		inset-inline-end: calc(var(--frame-gap) + var(--frame-inset) + var(--layout-comments-width) + var(--frame-gap));
 	}
 }
-body.has-frame .sidebar-column .quire-nav-section-heading:has(.rail-more-controls-head), body.has-frame .sidebar-column .quire-nav-section-body:has(> .rail-more-controls-rows) {
+body.has-frame .sidebar-column .quire-nav-section-heading:has(.rail-more-controls-head), body.has-frame .sidebar-column .quire-nav-section-body:has(> .rail-more-controls-rows), body.settings-hidden .rail-more-controls {
 	display: none;
 }
 .reading-panel[data-panel-side="light"], .architrave-panel-opener[data-panel-side="light"] {
@@ -4232,16 +4230,6 @@ body :is(.quire-textarea, textarea):not(:where(.reading-panel, .reading-panel *,
 	background: none;
 	border-radius: var(--radius-control);
 	transition: color var(--motion-duration-feedback) var(--motion-easing-standard);
-}
-.mobile-nav-bar .quire-masthead:active {
-	background: none;
-	color: var(--text-secondary);
-}
-@media (hover: hover) {
-	.mobile-nav-bar .quire-masthead:hover {
-		background: none;
-		color: var(--text-secondary);
-	}
 }
 .mobile-nav-bar .wp-block-navigation__responsive-container-open, .mobile-nav-bar .wp-block-navigation__responsive-container-close {
 	padding: 0;
@@ -6764,16 +6752,6 @@ html .quire-keys.quire-keys:has(> kbd + kbd) > kbd {
 		text-decoration: none;
 		transition: background-color var(--motion-duration-fast) var(--motion-easing-fade, ease-out);
 	}
-	@media (hover: hover) {
-		html:root body:not(.nav-top):not(.nav-bottom).has-frame .sidebar-logo-section .wp-block-site-title a:hover {
-			background: var(--surface-hover);
-			color: var(--text-primary);
-			opacity: 1;
-		}
-	}
-	html:root body:not(.nav-top):not(.nav-bottom).has-frame .sidebar-logo-section .wp-block-site-title a:active {
-		background: var(--surface-pressed);
-	}
 	html:root body:not(.nav-top):not(.nav-bottom).has-frame.has-frame .rail-collapse-corner.rail-collapse-corner {
 		inset-inline-start: calc(var(--frame-gap) + var(--frame-inset));
 	}
@@ -7179,10 +7157,10 @@ html[data-rail-pin] body.has-frame :is(.frame-paper, .wp-block-columns > .wp-blo
 		box-shadow: none;
 	}
 }
-html body.has-frame:not(.nav-top):not(.nav-bottom) .sidebar-column :is(.nav-end > :not(.rail-foot), .rail-foot > :not(.rail-more-trigger, .rail-foot-design, .rail-more-menu)) {
+html body.has-frame:not(.nav-top):not(.nav-bottom) .sidebar-column :is(.nav-end > :not(.rail-foot), .rail-foot > :not(.rail-more-trigger, .rail-foot-design, .rail-more-menu, .sidebar-search)) {
 	transition: opacity var(--drop-duration, 150ms) ease;
 }
-html body.has-frame:not(.nav-top):not(.nav-bottom):is([data-more-open], [data-aa-open]) .sidebar-column :is(.nav-end > :not(.rail-foot), .rail-foot > :not(.rail-more-trigger, .rail-foot-design, .rail-more-menu)) {
+html body.has-frame:not(.nav-top):not(.nav-bottom):is([data-more-open], [data-aa-open]) .sidebar-column :is(.nav-end > :not(.rail-foot), .rail-foot > :not(.rail-more-trigger, .rail-foot-design, .rail-more-menu, .sidebar-search)) {
 	opacity: 0;
 	pointer-events: none;
 }
@@ -7192,6 +7170,21 @@ html body.has-frame:not(.nav-top):not(.nav-bottom):is([data-more-open], [data-aa
 	}
 	html:root body.nav-search-start:not(.nav-top):not(.nav-bottom).has-frame .sidebar-column .nav-end > .rail-foot.rail-foot {
 		padding-block-start: var(--foot-top, var(--space-2));
+	}
+}
+@media (min-width: 1010px) {
+	html:root body.has-frame .sidebar-column .rail-foot.has-search > .sidebar-section.sidebar-search.sidebar-search {
+		order: 0;
+		grid-column: 1;
+		margin-block: 0;
+		padding-block: 0;
+		min-width: 0;
+	}
+	html:root body.has-frame:not(.nav-top):not(.nav-bottom) .sidebar-column .nav-end > .rail-foot.rail-foot.has-search {
+		padding-block-start: var(--space-2);
+	}
+	html:root body.has-frame:not(.nav-top):not(.nav-bottom) .sidebar-column .rail-foot.rail-foot.no-settings {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
 html:root[data-theme="neutral-dark"] {
@@ -7808,6 +7801,7 @@ html:root[data-theme$="-dark"] :is(.quire-menu, .paper-stack-menu, .post-ruler .
 	}
 	html:root body .mobile-dock .mobile-settings-trigger {
 		flex: none;
+		margin-inline-start: auto;
 		width: var(--layout-touch-target);
 		height: var(--layout-touch-target);
 		border-radius: var(--radius-lg);
@@ -7868,5 +7862,63 @@ html:root body .head-row .head-count {
 @media (min-width: 1010px) {
 	html:root body .comments-fold-body + :is(.article-tail, .post-neighbours) {
 		margin-block-start: calc(var(--space-reading-section) + var(--layout-control-height) / 2);
+	}
+}
+html:root body.name-face-menu.name-face-menu.name-face-menu :is(.sidebar-logo-section, .mobile-nav-bar) .wp-block-site-title .quire-masthead {
+	--name-scale: var(--ui-size, 1);
+	font-family: var(--font-sans);
+	font-weight: var(--font-weight-semibold);
+	font-style: normal;
+	font-variation-settings: normal;
+	letter-spacing: 0;
+	text-transform: none;
+}
+html:root body.name-face-titles.name-face-titles.name-face-titles :is(.sidebar-logo-section, .mobile-nav-bar) .wp-block-site-title .quire-masthead {
+	--name-scale: var(--head-size-sub, 1);
+	font-family: var(--head-face-sub, var(--head-face, var(--font-reading)));
+	font-weight: var(--head-weight-sub, var(--font-weight-semibold));
+	letter-spacing: var(--head-tracking-sub, var(--head-tracking, normal));
+}
+html:root body:is(.name-size-small, .name-size-medium, .name-size-large) {
+	--name-size: var(--text-base);
+}
+html:root body.name-size-medium.name-size-medium {
+	--name-size: var(--text-lg);
+}
+html:root body.name-size-large.name-size-large {
+	--name-size: var(--text-masthead);
+}
+@media (max-width: 1009px) {
+	html:root body:is(.name-size-small, .name-size-medium, .name-size-large) {
+		--name-size: var(--text-heading-md);
+	}
+	html:root body.name-size-medium.name-size-medium {
+		--name-size: var(--text-masthead);
+	}
+	html:root body.name-size-large.name-size-large {
+		--name-size: var(--text-heading-lg);
+	}
+}
+html:root body:is(.name-size-small, .name-size-medium, .name-size-large):is(.name-size-small, .name-size-medium, .name-size-large):is(.name-size-small, .name-size-medium, .name-size-large) :is(.sidebar-logo-section, .mobile-nav-bar) .wp-block-site-title .quire-masthead {
+	font-size: max(var(--text-floor-ui), calc(var(--name-size) * var(--name-scale, 1)));
+}
+body:not(.has-frame) .sidebar-logo-section .wp-block-site-tagline {
+	order: 3;
+}
+body:not(.has-frame) .sidebar-logo-section:has(.wp-block-site-tagline) {
+	padding-block-start: var(--space-3);
+}
+@media (max-width: 1009px) {
+	html:root body .mobile-nav-bar .wp-block-site-title {
+		flex: 0 1 auto;
+		min-width: 0;
+	}
+	html:root body .mobile-nav-bar .wp-block-site-title .quire-masthead {
+		display: block;
+		min-width: 0;
+		overflow: hidden;
+		line-height: var(--layout-action-square);
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 }

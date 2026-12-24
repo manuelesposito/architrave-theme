@@ -125,7 +125,7 @@ function architrave_sections_list( $sections ) {
 }
 
 function architrave_post_sections_markup() {
-	if ( ! is_singular( 'post' ) ) {
+	if ( ! is_singular( 'post' ) || ! architrave_contents_shown() ) {
 		return '';
 	}
 
@@ -186,7 +186,7 @@ add_filter( 'render_block', 'architrave_post_sections_slot', 10, 2 );
 function architrave_sections_comments_link() {
 	$post_id = get_queried_object_id();
 	$count   = (int) get_comments_number( $post_id );
-	if ( ! comments_open( $post_id ) && $count < 1 ) {
+	if ( ( ! comments_open( $post_id ) && $count < 1 ) || ( function_exists( 'architrave_template_has_comments' ) && ! architrave_template_has_comments() ) ) {
 		return '';
 	}
 	$label = function_exists( 'architrave_comments_fold_label' )

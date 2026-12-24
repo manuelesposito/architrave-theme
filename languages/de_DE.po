@@ -339,17 +339,9 @@ msgid_plural "%1$s more pictures in %2$s"
 msgstr[0] "%1$s weiteres Bild in %2$s"
 msgstr[1] "%1$s weitere Bilder in %2$s"
 
-#: inc/frame.php:133
-msgid "Insets the site from the edge of the window and lifts the reading column onto its own surface. The column scrolls instead of the window. Turn this off if scrolling or jumping to a heading misbehaves."
-msgstr "Rückt die Website vom Fensterrand ab und hebt die Lesespalte auf eine eigene Fläche. Die Spalte scrollt statt des Fensters. Schalte das aus, wenn das Scrollen oder der Sprung zu einer Überschrift nicht richtig funktioniert."
-
-#: inc/frame.php:132
+#: inc/navigation-position.php
 msgid "Frame the page"
 msgstr "Seite rahmen"
-
-#: inc/frame.php:111
-msgid "Layout"
-msgstr "Layout"
 
 #: inc/frame.php:56
 msgid "© %1$s %2$s. Theme: %3$s"
@@ -756,3 +748,173 @@ msgstr "Ähnliche Beiträge"
 #: functions.php
 msgid "Reset text size"
 msgstr "Textgröße zurücksetzen"
+
+#: inc/show-hide.php
+msgid "Settings button"
+msgstr "Einstellungen"
+
+#: inc/show-hide.php
+msgid "Text size, light and dark, for readers."
+msgstr "Textgröße, hell und dunkel, für alle, die lesen."
+
+#: inc/show-hide.php
+msgid "Share buttons"
+msgstr "Teilen"
+
+#: inc/show-hide.php
+msgid "Copy URL on articles and post lists."
+msgstr "URL kopieren, bei Artikeln und in Listen."
+
+#: inc/show-hide.php
+msgid "Icons, counts, comments and the form. Nothing is deleted."
+msgstr "Symbole, Anzahl, Kommentare und Formular. Gelöscht wird nichts."
+
+#: inc/show-hide.php
+msgid "Contents button"
+msgstr "Inhalt"
+
+#: inc/show-hide.php
+msgid "The list of an article's headings."
+msgstr "Die Liste der Überschriften eines Artikels."
+
+#: inc/show-hide.php
+msgid "Focus button"
+msgstr "Fokus"
+
+#: inc/show-hide.php
+msgid "Hides everything around the text."
+msgstr "Blendet alles um den Text herum aus."
+
+#: inc/navigation-position.php
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+#: inc/navigation-position.php
+msgid "Hide"
+msgstr "Ausblenden"
+
+#: inc/navigation-position.php
+msgid "Show"
+msgstr "Anzeigen"
+
+#: inc/navigation-position.php
+msgid "Show on the site"
+msgstr "Auf der Website anzeigen"
+
+#: inc/navigation-position.php
+msgid "Where the search field stands in the navigation."
+msgstr "Wo das Suchfeld in der Navigation steht."
+
+#: inc/navigation-position.php
+msgid "With More, at the end"
+msgstr "Bei „Mehr“, am Ende"
+
+#: inc/navigation-position.php
+msgid "With the site name, at the start"
+msgstr "Beim Namen der Website, am Anfang"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Phone menu"
+msgstr "Handymenü"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "More menu"
+msgstr "Mehr-Menü"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Credit line"
+msgstr "Fußzeile mit Copyright"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: aside"
+msgstr "Beitragskarte: Kurzmitteilung"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: gallery"
+msgstr "Beitragskarte: Galerie"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: image"
+msgstr "Beitragskarte: Bild"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: link"
+msgstr "Beitragskarte: Link"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: quote"
+msgstr "Beitragskarte: Zitat"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post card: status"
+msgstr "Beitragskarte: Status"
+
+#: inc/reader-side.php
+msgid "Readers see"
+msgstr "Leser:innen sehen"
+
+#: inc/navigation-position.php
+msgid "Automatic follows each reader's own system, and readers may choose light or dark in Settings. With Light or Dark everyone sees that side and there is no choice."
+msgstr "Automatisch folgt dem System aller Leser:innen, und in den Einstellungen können sie hell oder dunkel wählen. Bei Hell oder Dunkel sehen alle nur diese Seite, ohne Auswahl."
+
+#: inc/show-hide.php
+msgid "Name, picture and bio under a post."
+msgstr "Name, Bild und Kurztext unter einem Beitrag."
+
+#: inc/show-hide.php
+msgid "Previous and next post"
+msgstr "Vorheriger und nächster Beitrag"
+
+#: inc/show-hide.php
+msgid "The two cards at the end of a post."
+msgstr "Die zwei Karten am Ende eines Beitrags."
+
+#: inc/show-hide.php
+msgid "The list from Jetpack under a post."
+msgstr "Die Liste von Jetpack unter einem Beitrag."
+
+#: inc/show-hide.php
+msgid "Frame"
+msgstr "Rahmen"
+
+#: inc/show-hide.php
+msgid "The page stands on its own surface and scrolls inside it. Without the frame the whole window scrolls and the navigation is on the left."
+msgstr "Die Seite steht auf einer eigenen Fläche und scrollt darin. Ohne Rahmen scrollt das ganze Fenster und die Navigation steht links."
+
+#: inc/site-title.php
+msgid "Site title font"
+msgstr "Schrift des Website-Titels"
+
+#: inc/site-title.php
+msgid "Site title size"
+msgstr "Größe des Website-Titels"
+
+#: inc/site-title.php
+msgid "Sans serif, like the menu"
+msgstr "Serifenlos, wie das Menü"
+
+#: inc/site-title.php
+msgid "Serif, like the post titles"
+msgstr "Mit Serifen, wie die Beitragstitel"
+
+#: inc/site-title.php
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Back to the default"
+msgstr "Zurück zum Standard"
+
+msgid "Error 404"
+msgstr "Fehler 404"

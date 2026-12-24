@@ -184,7 +184,7 @@ function architrave_rail_sections_flag() {
 add_action( 'wp_head', 'architrave_rail_sections_flag', 1 );
 
 if ( ! defined( 'ARCHITRAVE_PANEL_HOST' ) ) {
-	define( 'ARCHITRAVE_PANEL_HOST', 4 );
+	define( 'ARCHITRAVE_PANEL_HOST', 5 );
 }
 
 if ( ! defined( 'ARCHITRAVE_PANEL_NEEDS' ) ) {
@@ -195,13 +195,9 @@ function architrave_panel_active() {
 	return (bool) apply_filters( 'architrave_panel_active', $there );
 }
 
-function architrave_rail_more_body_class( $classes ) {
-	if ( ! defined( 'ARCHITRAVE_PANEL_VERSION' ) || version_compare( ARCHITRAVE_PANEL_VERSION, '0.58.13', '>=' ) ) {
-		$classes[] = 'rail-more-may-leave';
-	}
-	return $classes;
+function architrave_more_may_leave() {
+	return ! defined( 'ARCHITRAVE_PANEL_VERSION' ) || version_compare( ARCHITRAVE_PANEL_VERSION, '0.58.13', '>=' );
 }
-add_filter( 'body_class', 'architrave_rail_more_body_class' );
 
 function architrave_tag_cloud_floor( $metadata ) {
 	if ( isset( $metadata['name'], $metadata['attributes']['smallestFontSize'] ) && 'core/tag-cloud' === $metadata['name'] ) {
@@ -265,7 +261,7 @@ function architrave_enqueue_scripts() {
 
 	wp_add_inline_script(
 		'architrave-focus-mode',
-		'window.architravePanelActive = ' . ( architrave_panel_active() ? 'true' : 'false' ) . ';',
+		'window.architravePanelActive = ' . ( architrave_panel_active() ? 'true' : 'false' ) . ';' . ( architrave_focus_shown() ? '' : 'window.architraveNoFocus = true;' ) . architrave_fixed_side_script(),
 		'before'
 	);
 	wp_enqueue_script(
@@ -510,14 +506,16 @@ function architrave_first_look() {
 	if ( ! architrave_scripts_wait() ) {
 		return;
 	}
+	$fixed = architrave_fixed_side();
 	wp_print_inline_script_tag(
 		'(function(){var r=document.documentElement;function g(k){try{return localStorage.getItem(k)}catch(e){return null}}' .
 		'var s=g("quire-side"),o=g("quire-palette")?null:g("quire-theme")||g("colorMode");' .
 		'if(o)s=/(-dark|^night|^bark|^moss)$/.test(o)?"dark":/(-light|^day|^oat|^clay|^camel|^concrete)$/.test(o)?"light":"auto";' .
+		( $fixed ? 's="' . $fixed . '";' : '' ) .
 		'if(s!=="light"&&s!=="dark")s=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";' .
 		'if(s==="dark")r.setAttribute("data-theme","neutral-dark");else r.removeAttribute("data-theme");r.style.colorScheme=s;' .
 		'var z=g("architrave-reading");if(/^(tiny|small|compact|default|comfortable|large|huge)$/.test(z||""))r.setAttribute("data-reading",z);' .
-		'if(g("architrave-focus")==="on")r.setAttribute("data-focus-on","");})();',
+		( architrave_focus_shown() ? 'if(g("architrave-focus")==="on")r.setAttribute("data-focus-on","");' : '' ) . '})();',
 		array( 'id' => 'architrave-first-look' )
 	);
 }
@@ -1955,6 +1953,11 @@ add_action( 'wp_head', 'architrave_rail_early_collapse', 1 );
 
 function architrave_theme_color_meta() {
 
+	$fixed = architrave_fixed_side();
+	if ( $fixed ) {
+		echo '<meta name="theme-color" content="' . ( 'dark' === $fixed ? '#2b2b2b' : '#f2f2f2' ) . '">' . "\n";
+		return;
+	}
 	echo '<meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">' . "\n";
 	echo '<meta name="theme-color" content="#2b2b2b" media="(prefers-color-scheme: dark)">' . "\n";
 }
@@ -2068,7 +2071,7 @@ function architrave_design_square_foot( $block_content, $block ) {
 	if ( 'core/group' !== ( $block['blockName'] ?? '' ) || false === strpos( $block['attrs']['className'] ?? '', 'rail-foot' ) ) {
 		return $block_content;
 	}
-	if ( false !== strpos( $block_content, 'data-live-design-slot' ) ) {
+	if ( false !== strpos( $block_content, 'data-live-design-slot' ) || ! architrave_settings_shown() ) {
 		return $block_content;
 	}
 
@@ -2089,7 +2092,7 @@ function architrave_paper_stack() {
 
 	$out = '';
 
-	$has_sections = is_singular( 'post' ) && function_exists( 'architrave_post_sections' )
+	$has_sections = is_singular( 'post' ) && architrave_contents_shown() && function_exists( 'architrave_post_sections' )
 		&& count( architrave_post_sections( get_queried_object_id() ) ) >= ARCHITRAVE_SECTIONS_MINIMUM;
 	if ( $has_sections ) {
 
@@ -2115,7 +2118,7 @@ function architrave_paper_stack() {
 		. '</span>';
 
 	return ( '' !== $out ? '<div class="paper-stack quire-surface">' . $out . '</div>' : '' )
-		. '<div class="paper-stack paper-corner-foot quire-surface">' . $focus . '</div>';
+		. ( architrave_focus_shown() ? '<div class="paper-stack paper-corner-foot quire-surface">' . $focus . '</div>' : '' );
 }
 add_action( 'wp_footer', 'architrave_rail_expand_control' );
 
@@ -2365,7 +2368,8 @@ function architrave_nav_frame_off_search( $parsed_block ) {
 		return $parsed_block;
 	}
 
-	$wanted = function_exists( 'architrave_nav_search' ) && 'start' === architrave_nav_search();
+	$place  = architrave_nav_search();
+	$wanted = 'end' !== $place;
 	if ( ( architrave_frame_enabled() && ! $wanted ) || empty( $parsed_block['innerBlocks'] ) ) {
 		return $parsed_block;
 	}
@@ -2387,7 +2391,9 @@ function architrave_nav_frame_off_search( $parsed_block ) {
 	foreach ( $parsed_block['innerBlocks'][ $end ]['innerBlocks'] as $j => $inner ) {
 		if ( 'core/group' === ( $inner['blockName'] ?? '' ) && architrave_block_has_class( $inner, 'sidebar-search' ) ) {
 			$search = architrave_take_inner_block( $parsed_block['innerBlocks'][ $end ], $j );
-			architrave_append_inner_block( $parsed_block['innerBlocks'][ $start ], $search );
+			if ( 'hidden' !== $place ) {
+				architrave_append_inner_block( $parsed_block['innerBlocks'][ $start ], $search );
+			}
 			break;
 		}
 	}
@@ -2508,6 +2514,26 @@ function architrave_editor_ladder() {
 		array(),
 		file_exists( $ladder ) ? (string) filemtime( $ladder ) : null
 	);
+
+	$canvas = get_theme_file_path( 'assets/css/editor-canvas.css' );
+	wp_enqueue_style(
+		'architrave-editor-canvas',
+		get_theme_file_uri( 'assets/css/editor-canvas.css' ),
+		array( 'architrave-editor-ladder' ),
+		file_exists( $canvas ) ? (string) filemtime( $canvas ) : null
+	);
+
+	$name = architrave_nav_saved();
+	$size = array( 'small' => array( 13, 18 ), 'medium' => array( 16, 20 ), 'large' => array( 20, 24 ) )[ $name['name_size'] ];
+	wp_add_inline_style(
+		'architrave-editor-canvas',
+		sprintf(
+			'.editor-styles-wrapper :is(.sidebar-column, .mobile-nav-bar) .wp-block-site-title{font-family:var(--wp--preset--font-family--font-%1$s) !important;font-size:%2$dpx}.editor-styles-wrapper .mobile-nav-bar .wp-block-site-title{font-size:%3$dpx}',
+			'titles' === $name['name_face'] ? 'serif' : 'sans',
+			$size[0],
+			$size[1]
+		)
+	);
 }
 add_action( 'enqueue_block_assets', 'architrave_editor_ladder' );
 
@@ -2557,7 +2583,7 @@ function architrave_enqueue_styles() {
 }
 add_action( 'wp_enqueue_scripts', 'architrave_enqueue_styles' );
 
-foreach ( array( 'frame', 'navigation-position', 'comments-fold', 'comments-side', 'comments-mentions', 'post-sections', 'post-actions', 'post-ruler', 'content-image-size', 'page-updated', 'post-tags', 'post-neighbours', 'link-card', 'gallery-card', 'shortcuts', 'jetpack-related-posts' , 'site-styles'  )  as $architrave_part ) {
+foreach ( array( 'frame', 'navigation-position', 'reader-side', 'show-hide', 'site-title', 'comments-fold', 'comments-side', 'comments-mentions', 'post-sections', 'post-actions', 'post-ruler', 'content-image-size', 'page-updated', 'post-tags', 'post-neighbours', 'link-card', 'gallery-card', 'shortcuts', 'jetpack-related-posts' , 'site-styles'  )  as $architrave_part ) {
 	if ( 'site-styles' === $architrave_part ) {
 		continue;
 	}

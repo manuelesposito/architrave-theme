@@ -1,5 +1,5 @@
 
-.editor-styles-wrapper {
+.editor-styles-wrapper:not(:has(:is(.content-column, .sidebar-column, .mobile-panel))) {
 	max-width: 860px;
 	margin-left: auto;
 	margin-right: auto;

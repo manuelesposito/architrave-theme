@@ -53,7 +53,7 @@
 		var rowOffset = Math.max(barBottom, 0) + 'px';
 		if (rowOffset !== lastTop) {
 			lastTop = rowOffset;
-			root.style.setProperty('--architrave-sections-top', rowOffset);
+			(document.querySelector('.post-sections-bar') || root).style.setProperty('--architrave-sections-top', rowOffset);
 		}
 		var row = document.querySelector('.post-sections-phone');
 		

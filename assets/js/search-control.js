@@ -169,6 +169,9 @@
 		if (e.key.toLowerCase() !== 'k') {
 			return;
 		}
+		if (document.body.classList.contains('search-hidden')) {
+			return; // the owner took the search out of the navigation
+		}
 		var el = document.activeElement;
 		if (provider) {
 			if (provider.isOpen()) {

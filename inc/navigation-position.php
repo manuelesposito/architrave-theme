@@ -47,6 +47,7 @@ function architrave_nav_search_places() {
 	return array(
 		'end'   => __( 'With More, at the end', 'architrave' ),
 		'start' => __( 'With the site name, at the start', 'architrave' ),
+		'hidden' => __( 'Hidden', 'architrave' ),
 	);
 }
 
@@ -85,13 +86,47 @@ function architrave_sanitize_settings( $input ) {
 	$input    = array_merge( $saved, $input );
 	$position = isset( $input['nav_position'] ) ? sanitize_key( $input['nav_position'] ) : 'left';
 	$search   = isset( $input['nav_search'] ) ? sanitize_key( $input['nav_search'] ) : 'end';
-	return array(
+	$out      = array(
 		'nav_position' => array_key_exists( $position, architrave_nav_positions() ) ? $position : 'left',
 		'nav_search'   => array_key_exists( $search, architrave_nav_search_places() ) ? $search : 'end',
 	);
+	$side               = isset( $input['reader_side'] ) ? sanitize_key( $input['reader_side'] ) : 'auto';
+	$out['reader_side'] = array_key_exists( $side, architrave_reader_sides() ) ? $side : 'auto';
+
+	$out['frame'] = isset( $input['frame'] ) ? ( 'off' === $input['frame'] ? 'off' : 'on' ) : ( get_theme_mod( 'architrave_frame', true ) ? 'on' : 'off' );
+
+	$shown = isset( $input['name_shown'] ) && is_string( $input['name_shown'] ) ? $input['name_shown'] : '';
+	if ( '' !== $shown && ! isset( $saved['name_face'] ) && ! isset( $saved['name_size'] ) && ( $input['name_face'] ?? '' ) . '|' . ( $input['name_size'] ?? '' ) === $shown ) {
+		unset( $input['name_face'], $input['name_size'] );
+	}
+	foreach ( architrave_name_choices() as $key => $known ) {
+		$value = isset( $input[ $key ] ) ? sanitize_key( $input[ $key ] ) : '';
+		if ( isset( $known[ $value ] ) ) {
+			$out[ $key ] = $value;
+		}
+	}
+
+	foreach ( array_keys( architrave_parts_offered() ) as $part ) {
+		$out[ 'part_' . $part ] = 'hide' === ( $input[ 'part_' . $part ] ?? 'show' ) ? 'hide' : 'show';
+	}
+	return $out;
 }
 
 function architrave_register_settings() {
+
+	add_filter(
+		'option_page_capability_architrave_settings',
+		function () {
+			return 'edit_theme_options';
+		}
+	);
+	$parts = array();
+	foreach ( array_keys( architrave_parts_offered() ) as $part ) {
+		$parts[ 'part_' . $part ] = array(
+			'type' => 'string',
+			'enum' => array( 'show', 'hide' ),
+		);
+	}
 	register_setting(
 		'architrave_settings',
 		'architrave_settings',
@@ -100,7 +135,9 @@ function architrave_register_settings() {
 			'default'           => array(
 				'nav_position' => 'left',
 				'nav_search'   => 'end',
-			),
+				'reader_side'  => 'auto',
+				'frame'        => get_theme_mod( 'architrave_frame', true ) ? 'on' : 'off',
+			) + array_fill_keys( array_keys( $parts ), 'show' ),
 			'sanitize_callback' => 'architrave_sanitize_settings',
 			'show_in_rest'      => array(
 				'schema' => array(
@@ -114,7 +151,23 @@ function architrave_register_settings() {
 							'type' => 'string',
 							'enum' => array_keys( architrave_nav_search_places() ),
 						),
-					),
+						'reader_side'  => array(
+							'type' => 'string',
+							'enum' => array_keys( architrave_reader_sides() ),
+						),
+						'frame'        => array(
+							'type' => 'string',
+							'enum' => array( 'on', 'off' ),
+						),
+						'name_face'    => array(
+							'type' => 'string',
+							'enum' => array_keys( architrave_name_choices()['name_face'] ),
+						),
+						'name_size'    => array(
+							'type' => 'string',
+							'enum' => array_keys( architrave_name_choices()['name_size'] ),
+						),
+					) + $parts,
 				),
 			),
 		)
@@ -123,7 +176,8 @@ function architrave_register_settings() {
 add_action( 'init', 'architrave_register_settings' );
 
 function architrave_nav_saved() {
-	return architrave_sanitize_settings( array() );
+	$saved = architrave_sanitize_settings( array() );
+	return $saved + architrave_name_rest( 'on' === $saved['frame'], $saved['name_face'] ?? '' );
 }
 
 function architrave_host_options() {
@@ -158,12 +212,79 @@ function architrave_host_options() {
 			'value'   => $saved['nav_search'],
 			'choices' => $choices( architrave_nav_search_places() ),
 		),
+
+		'readerSide'  => array(
+			'key'     => 'readers',
+			'label'   => __( 'Readers see', 'architrave' ),
+			'value'   => $saved['reader_side'],
+			'choices' => $choices( architrave_reader_sides() ),
+		),
 	);
+
+	$options['nameFace'] = array(
+		'key'     => 'name_face',
+		'label'   => __( 'Site title font', 'architrave' ),
+		'value'   => $saved['name_face'],
+		'choices' => $choices( architrave_name_choices()['name_face'] ),
+	);
+	$options['nameSize'] = array(
+		'key'     => 'name_size',
+		'label'   => __( 'Site title size', 'architrave' ),
+		'value'   => $saved['name_size'],
+		'choices' => $choices( architrave_name_choices()['name_size'] ),
+	);
+
+	foreach ( array_filter( architrave_parts_offered(), 'architrave_part_asked', ARRAY_FILTER_USE_KEY ) as $part => $say ) {
+		$options[ 'show' . ucfirst( $part ) ] = array(
+			'key'     => $part,
+			'label'   => $say[0],
+			'value'   => $saved[ 'part_' . $part ],
+			'choices' => $choices(
+				array(
+					'show' => __( 'Show', 'architrave' ),
+					'hide' => __( 'Hide', 'architrave' ),
+				)
+			),
+		);
+	}
 	wp_print_inline_script_tag( 'window.architraveHostOptions = ' . wp_json_encode( $options ) . ';' );
 }
 add_action( 'wp_head', 'architrave_host_options', 5 );
 
 function architrave_nav_route() {
+	$keys = array(
+		'position' => 'nav_position',
+		'search'   => 'nav_search',
+		'readers'  => 'reader_side',
+	);
+	$args = array(
+		'position' => array(
+			'type' => 'string',
+			'enum' => array_keys( architrave_nav_positions() ),
+		),
+		'search'   => array(
+			'type' => 'string',
+			'enum' => array_keys( architrave_nav_search_places() ),
+		),
+		'readers'  => array(
+			'type' => 'string',
+			'enum' => array_keys( architrave_reader_sides() ),
+		),
+	);
+	foreach ( architrave_name_choices() as $key => $known ) {
+		$keys[ $key ] = $key;
+		$args[ $key ] = array(
+			'type' => 'string',
+			'enum' => array_keys( $known ),
+		);
+	}
+	foreach ( array_keys( architrave_parts_offered() ) as $part ) {
+		$keys[ $part ] = 'part_' . $part;
+		$args[ $part ] = array(
+			'type' => 'string',
+			'enum' => array( 'show', 'hide' ),
+		);
+	}
 	register_rest_route(
 		'architrave-theme/v1',
 		'/navigation',
@@ -172,32 +293,24 @@ function architrave_nav_route() {
 			'permission_callback' => function () {
 				return current_user_can( 'edit_theme_options' );
 			},
-			'args'                => array(
-				'position' => array(
-					'type' => 'string',
-					'enum' => array_keys( architrave_nav_positions() ),
-				),
-				'search'   => array(
-					'type' => 'string',
-					'enum' => array_keys( architrave_nav_search_places() ),
-				),
-			),
-			'callback'            => function ( WP_REST_Request $request ) {
+			'args'                => $args,
+			'callback'            => function ( WP_REST_Request $request ) use ( $keys ) {
 				$next = array();
-				if ( null !== $request->get_param( 'position' ) ) {
-					$next['nav_position'] = $request->get_param( 'position' );
-				}
-				if ( null !== $request->get_param( 'search' ) ) {
-					$next['nav_search'] = $request->get_param( 'search' );
+				foreach ( $keys as $asked => $kept ) {
+					if ( null !== $request->get_param( $asked ) ) {
+						$next[ $kept ] = $request->get_param( $asked );
+					}
 				}
 				if ( $next ) {
 					update_option( 'architrave_settings', architrave_sanitize_settings( $next ) );
 				}
 				$saved = architrave_nav_saved();
 				return rest_ensure_response(
-					array(
-						'position' => $saved['nav_position'],
-						'search'   => $saved['nav_search'],
+					array_map(
+						function ( $kept ) use ( $saved ) {
+							return $saved[ $kept ];
+						},
+						$keys
 					)
 				);
 			},
@@ -241,6 +354,9 @@ function architrave_nav_position_body_class( $classes ) {
 	}
 	if ( ! architrave_focus_shown() ) {
 		$classes[] = 'focus-parked';
+	}
+	if ( ! architrave_search_shown() ) {
+		$classes[] = 'search-hidden';
 	}
 	return $classes;
 }
@@ -334,11 +450,13 @@ function architrave_settings_page() {
 	}
 	$current = architrave_nav_position();
 	$search  = architrave_nav_search();
+	$saved   = architrave_nav_saved();
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'Architrave', 'architrave' ); ?></h1>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'architrave_settings' ); ?>
+			<input type="hidden" name="architrave_settings[name_shown]" value="<?php echo esc_attr( $saved['name_face'] . '|' . $saved['name_size'] ); ?>" />
 			<table class="form-table" role="presentation">
 				<tr>
 					<th scope="row"><?php esc_html_e( 'Navigation', 'architrave' ); ?></th>
@@ -355,6 +473,22 @@ function architrave_settings_page() {
 						</fieldset>
 					</td>
 				</tr>
+				<?php foreach ( array( 'name_face' => __( 'Site title font', 'architrave' ), 'name_size' => __( 'Site title size', 'architrave' ) ) as $key => $heading ) : ?>
+				<tr>
+					<th scope="row"><?php echo esc_html( $heading ); ?></th>
+					<td>
+						<fieldset>
+							<legend class="screen-reader-text"><span><?php echo esc_html( $heading ); ?></span></legend>
+							<?php foreach ( architrave_name_choices()[ $key ] as $value => $label ) : ?>
+								<label>
+									<input type="radio" name="architrave_settings[<?php echo esc_attr( $key ); ?>]" value="<?php echo esc_attr( $value ); ?>" <?php checked( $saved[ $key ], $value ); ?> />
+									<?php echo esc_html( $label ); ?>
+								</label><br />
+							<?php endforeach; ?>
+						</fieldset>
+					</td>
+				</tr>
+				<?php endforeach; ?>
 				<tr>
 					<th scope="row"><?php esc_html_e( 'Search', 'architrave' ); ?></th>
 					<td>
@@ -370,6 +504,48 @@ function architrave_settings_page() {
 						</fieldset>
 					</td>
 				</tr>
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Readers see', 'architrave' ); ?></th>
+					<td>
+						<fieldset>
+							<legend class="screen-reader-text"><span><?php esc_html_e( 'Readers see', 'architrave' ); ?></span></legend>
+							<?php foreach ( architrave_reader_sides() as $value => $label ) : ?>
+								<label>
+									<input type="radio" name="architrave_settings[reader_side]" value="<?php echo esc_attr( $value ); ?>" <?php checked( $saved['reader_side'], $value ); ?> />
+									<?php echo esc_html( $label ); ?>
+								</label><br />
+							<?php endforeach; ?>
+							<p class="description"><?php esc_html_e( 'Automatic follows each reader\'s own system, and readers may choose light or dark in Settings. With Light or Dark everyone sees that side and there is no choice.', 'architrave' ); ?></p>
+						</fieldset>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Show on the site', 'architrave' ); ?></th>
+					<td>
+						<fieldset>
+							<legend class="screen-reader-text"><span><?php esc_html_e( 'Show on the site', 'architrave' ); ?></span></legend>
+							<?php foreach ( array_filter( architrave_parts_offered(), 'architrave_part_asked', ARRAY_FILTER_USE_KEY ) as $part => $say ) : ?>
+								<label>
+									<input type="hidden" name="architrave_settings[part_<?php echo esc_attr( $part ); ?>]" value="hide" />
+									<input type="checkbox" name="architrave_settings[part_<?php echo esc_attr( $part ); ?>]" value="show" <?php checked( $saved[ 'part_' . $part ], 'show' ); ?> />
+									<?php echo esc_html( $say[0] ); ?>
+								</label>
+								<p class="description"><?php echo esc_html( $say[1] ); ?></p><br />
+							<?php endforeach; ?>
+						</fieldset>
+					</td>
+				</tr>
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Frame', 'architrave' ); ?></th>
+					<td>
+						<label>
+							<input type="hidden" name="architrave_settings[frame]" value="off" />
+							<input type="checkbox" name="architrave_settings[frame]" value="on" <?php checked( $saved['frame'], 'on' ); ?> />
+							<?php esc_html_e( 'Frame the page', 'architrave' ); ?>
+						</label>
+						<p class="description"><?php esc_html_e( 'The page stands on its own surface and scrolls inside it. Without the frame the whole window scrolls and the navigation is on the left.', 'architrave' ); ?></p>
+					</td>
+				</tr>
 			</table>
 			<?php submit_button(); ?>
 		</form>
@@ -382,11 +558,11 @@ function architrave_parked() {
 }
 
 function architrave_contents_shown() {
-	return (bool) apply_filters( 'architrave_contents_shown', true );
+	return (bool) apply_filters( 'architrave_contents_shown', architrave_part_shown( 'contents' ) );
 }
 
 function architrave_focus_shown() {
-	return (bool) apply_filters( 'architrave_focus_shown', true );
+	return (bool) apply_filters( 'architrave_focus_shown', architrave_part_shown( 'focus' ) );
 }
 
 function architrave_long_menu_preview( $block_content, $block ) {
@@ -484,9 +660,9 @@ function architrave_nav_preview_carry() {
 		return;
 	}
 	$kept = array();
-	foreach ( array( 'nav', 'menu', 'search', 'frame', 'bar', 'contents', 'rail' ) as $key ) {
+	foreach ( array( 'nav', 'menu', 'search', 'frame', 'bar', 'contents', 'rail', 'hide', 'readers', 'name_face', 'name_size' ) as $key ) {
 		if ( isset( $_GET[ $key ] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only look, nothing is saved.
-			$kept[ $key ] = sanitize_key( wp_unslash( $_GET[ $key ] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+			$kept[ $key ] = sanitize_text_field( wp_unslash( $_GET[ $key ] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		}
 	}
 	if ( ! $kept ) {

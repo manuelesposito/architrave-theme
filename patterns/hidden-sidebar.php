@@ -11,9 +11,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 ?>
 <!-- wp:column {"width":"270px","className":"sidebar-column quire-surface"} -->
 <div class="wp-block-column sidebar-column quire-surface" style="flex-basis:270px">
+<?php  ?>
 <!-- wp:group {"className":"nav-compartment nav-start","layout":{"type":"default"}} -->
-<div class="wp-block-group nav-compartment nav-start"><!-- wp:group {"className":"sidebar-logo-section","style":{"border":{"bottom":{"color":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dborder)","style":"solid","width":"1px"}}}} -->
-<div class="wp-block-group sidebar-logo-section" style=""><!-- wp:site-logo {"width":36,"isLink":true} /-->
+<div class="wp-block-group nav-compartment nav-start"><!-- wp:group {"className":"sidebar-logo-section"} -->
+<div class="wp-block-group sidebar-logo-section"><?php  ?>
+<!-- wp:site-logo {"width":36,"isLink":true} /-->
 
 <!-- wp:site-title {"level":1,"fontFamily":"font-sans"} /-->
 
@@ -33,10 +35,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 <!-- wp:group {"className":"nav-compartment nav-end","layout":{"type":"default"}} -->
 <div class="wp-block-group nav-compartment nav-end">
+<?php  ?>
 <!-- wp:group {"className":"sidebar-section sidebar-search"} -->
 <div class="wp-block-group sidebar-section sidebar-search"><!-- wp:search {"label":<?php echo architrave_block_string( __( 'Search', 'architrave' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>,"showLabel":false,"placeholder":<?php echo architrave_block_string( __( 'Search', 'architrave' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>,"buttonText":<?php echo architrave_block_string( __( 'Search', 'architrave' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>,"buttonPosition":"no-button","className":"quire-search-field"} /--></div>
 <!-- /wp:group -->
 
+<?php  ?>
 <!-- wp:group {"className":"rail-foot","layout":{"type":"default"}} -->
 <div class="wp-block-group rail-foot"><!-- wp:html -->
 <button type="button" class="rail-more-trigger" aria-expanded="false" aria-controls="rail-more-menu">

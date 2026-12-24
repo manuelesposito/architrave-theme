@@ -728,3 +728,138 @@ msgstr ""
 #: functions.php
 msgid "Reset text size"
 msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Keyboard shortcuts"
+msgstr ""
+
+msgid "Back to the default"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Settings button"
+msgstr ""
+
+msgid "Text size, light and dark, for readers."
+msgstr ""
+
+msgid "Share buttons"
+msgstr ""
+
+msgid "Copy URL on articles and post lists."
+msgstr ""
+
+msgid "Icons, counts, comments and the form. Nothing is deleted."
+msgstr ""
+
+msgid "Contents button"
+msgstr ""
+
+msgid "The list of an article's headings."
+msgstr ""
+
+msgid "Focus button"
+msgstr ""
+
+msgid "Hides everything around the text."
+msgstr ""
+
+msgid "Name, picture and bio under a post."
+msgstr ""
+
+msgid "Previous and next post"
+msgstr ""
+
+msgid "The two cards at the end of a post."
+msgstr ""
+
+msgid "The list from Jetpack under a post."
+msgstr ""
+
+msgid "Sans serif, like the menu"
+msgstr ""
+
+msgid "Serif, like the post titles"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Top"
+msgstr ""
+
+msgid "Bottom"
+msgstr ""
+
+msgid "With More, at the end"
+msgstr ""
+
+msgid "With the site name, at the start"
+msgstr ""
+
+msgid "Hidden"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Readers see"
+msgstr ""
+
+msgid "Site title font"
+msgstr ""
+
+msgid "Site title size"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "The side of the screen the navigation stands on. Phones keep their own layout."
+msgstr ""
+
+msgid "Where the search field stands in the navigation."
+msgstr ""
+
+msgid "Automatic follows each reader's own system, and readers may choose light or dark in Settings. With Light or Dark everyone sees that side and there is no choice."
+msgstr ""
+
+msgid "Show on the site"
+msgstr ""
+
+msgid "Frame"
+msgstr ""
+
+msgid "The page stands on its own surface and scrolls inside it. Without the frame the whole window scrolls and the navigation is on the left."
+msgstr ""
+
+msgid "Show or hide the menu"
+msgstr ""
+
+msgid "Contents of the article"
+msgstr ""
+
+msgid "Show or hide the comments"
+msgstr ""
+
+msgid "Close what is open"
+msgstr ""
+
+msgid "This list"
+msgstr ""
+
+msgid "Done"
+msgstr ""

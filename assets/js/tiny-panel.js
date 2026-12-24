@@ -130,14 +130,15 @@
 					'<p class="rw-title" id="reading-panel-title" tabindex="-1" data-t="Settings"></p>' +
 				'</div>' +
 				'<div class="rw-scroll">' +
-					'<p class="rw-group" data-t="Appearance"></p>' +
+					
+					(window.architraveFixedSide ? '' : '<p class="rw-group" data-t="Appearance"></p>' +
 					'<div class="rw-looks" role="radiogroup" data-t-label="Appearance">' +
 						LOOKS.map(function (s) {
 							var on = s.id === n.side;
 							return '<button type="button" role="radio" class="rw-look' + (on ? ' is-on' : '') + '" aria-checked="' + on + '" data-panel-side="' + s.id + '">' +
 								'<span data-t="' + s.label + '"></span></button>';
 						}).join('') +
-					'</div>' +
+					'</div>') +
 					'<p class="rw-group"><span data-t="Text size"></span>' + (away ?
 						'<button type="button" class="rw-name is-away" data-panel-size="rest" data-t="' + label(at) + '" data-t-label="Reset text size" data-t-title="Reset text size"></button>' :
 						'<span class="rw-name" data-t="' + label(at) + '"></span>') + '</p>' +
@@ -199,7 +200,7 @@
 			
 			var inBarF = document.body.classList.contains('has-frame') && (document.body.classList.contains('nav-top') || document.body.classList.contains('nav-bottom'));
 			var gapF = inBarF ? 4 : 8;
-			var moreF = foot.querySelector('.rail-more-trigger');
+			var moreF = foot.classList.contains('has-search') ? foot.querySelector('.sidebar-search') : foot.querySelector('.rail-more-trigger'); 
 			var mb = moreF && moreF.getClientRects().length ? moreF.getBoundingClientRect() : null;
 			var topF = !inBarF && mb ? mb.top : fb.top;
 			var leftF = !inBarF && mb ? Math.min(mb.left, r.left) : fb.left;

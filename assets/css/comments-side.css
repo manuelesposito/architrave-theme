@@ -101,12 +101,10 @@
 		display: none;
 	}
 	
-	body.has-frame .comments-open-btn > span:not(.comments-count),
-	body.has-frame .comments-closed-mark > span {
+	body.has-frame .comments-open-btn > span:not(.comments-count) {
 		display: none;
 	}
-	body.has-frame .comments-open-btn,
-	body.has-frame .comments-closed-mark {
+	body.has-frame .comments-open-btn {
 		position: relative;
 		width: var(--layout-action-square);
 		padding-inline: 0;
@@ -140,24 +138,17 @@
 	}
 	
 	body.has-frame .comments-open-btn,
-	body.has-frame .comments-close-btn,
-	body.has-frame .comments-closed-mark {
+	body.has-frame .comments-close-btn {
 		height: var(--layout-action-square);
 		gap: var(--space-1-5);
 		font-size: var(--text-sm-contextual);
 	}
 	body.has-frame .comments-open-btn svg,
-	body.has-frame .comments-close-btn svg,
-	body.has-frame .comments-closed-mark svg {
+	body.has-frame .comments-close-btn svg {
 		width: var(--icon-control); 
 		height: var(--icon-control);
 		stroke-width: var(--icon-stroke-width);
 	}
-	body.has-frame .comments-closed-mark {
-		pointer-events: none;
-		cursor: default;
-	}
-	
 	
 	
 	body.has-frame .comments-side-head {

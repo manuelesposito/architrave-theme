@@ -7,15 +7,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 function architrave_share_control() {
 
 	$arrows = (bool) apply_filters( 'architrave_post_arrows_shown', false );
-	return '<span class="post-actions">'
-		. architrave_share_split( get_queried_object_id() )
-		. ( $arrows ? architrave_post_arrows( get_queried_object_id() ) : '' )
-		. '</span>';
+	$all    = architrave_share_split( get_queried_object_id() ) . ( $arrows ? architrave_post_arrows( get_queried_object_id() ) : '' );
+	return '' === $all ? '' : '<span class="post-actions">' . $all . '</span>';
 }
 
 function architrave_share_split( $post_id ) {
 	$copied = ' data-copied="' . esc_attr__( 'Copied', 'architrave' ) . '"'
 		. ' data-failed="' . esc_attr__( 'Could not copy', 'architrave' ) . '"';
+	$comments = architrave_share_comments( $post_id );
+	if ( ! architrave_share_shown() ) {
+		return '' === $comments ? '' : '<span class="post-share-split">' . $comments . '</span>';
+	}
 	return '<span class="post-share-split">'
 		. '<span class="quire-tooltip post-share" data-side="top">'
 		. '<button type="button" class="quire-button copy-md-btn copy-url-btn" aria-label="' . esc_attr__( 'Copy URL', 'architrave' ) . '" data-post-copy'
@@ -26,12 +28,12 @@ function architrave_share_split( $post_id ) {
 		. esc_html__( 'Copy URL', 'architrave' ) . '</span>'
 		. '</span>'
 		. apply_filters( 'architrave_share_more', '', $post_id )
-		. architrave_share_comments( $post_id )
+		. $comments
 		. '</span>';
 }
 
 function architrave_post_arrows( $post_id ) {
-	if ( ! $post_id || ! is_singular( 'post' ) ) {
+	if ( ! $post_id || ! is_singular( 'post' ) || ! architrave_part_shown( 'neighbours' ) ) {
 		return '';
 	}
 	$older = get_previous_post();
@@ -119,14 +121,15 @@ function architrave_card_count_on_date( $block_content, $block, $instance ) {
 		return $block_content;
 	}
 
-	$pill = ( get_comments_number( $post_id ) || comments_open( $post_id ) )
+	$pill = architrave_comments_shown() && ( get_comments_number( $post_id ) || comments_open( $post_id ) )
 		? architrave_comments_pill( $post_id )
 		: '';
 
-	$pill = '<span class="post-actions">'
-		. $pill
-		. architrave_share_split( $post_id )
-		. '</span>';
+	$pill .= architrave_share_split( $post_id );
+	if ( '' === $pill ) {
+		return $block_content;
+	}
+	$pill = '<span class="post-actions">' . $pill . '</span>';
 
 	$at = strrpos( $block_content, '</' );
 	if ( false === $at ) {

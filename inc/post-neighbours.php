@@ -67,7 +67,7 @@ function architrave_post_neighbour_card( $post, $direction ) {
 }
 
 function architrave_post_neighbours_script() {
-	if ( ! is_singular( 'post' ) ) {
+	if ( ! is_singular( 'post' ) || ! architrave_part_shown( 'neighbours' ) ) {
 		return;
 	}
 	wp_enqueue_script(
@@ -81,7 +81,7 @@ function architrave_post_neighbours_script() {
 add_action( 'wp_enqueue_scripts', 'architrave_post_neighbours_script' );
 
 function architrave_render_post_neighbours() {
-	if ( ! is_singular( 'post' ) ) {
+	if ( ! is_singular( 'post' ) || ! architrave_part_shown( 'neighbours' ) ) {
 		return '';
 	}
 	$previous = architrave_post_neighbour_card( get_previous_post(), 'previous' );

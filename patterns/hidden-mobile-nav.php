@@ -9,6 +9,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
+<?php  ?>
+<?php  ?>
 <!-- wp:group {"className":"mobile-nav-bar quire-surface","layout":{"type":"default"}} -->
 <div class="wp-block-group mobile-nav-bar quire-surface"><!-- wp:site-title {"level":0,"isLink":true,"fontFamily":"font-sans"} /-->
 
@@ -34,6 +36,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 </form>
 <!-- /wp:html -->
 
+<?php  ?>
 <!-- wp:latest-posts {"postsToShow":8} /--></div>
 <!-- /wp:group -->
 
