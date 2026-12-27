@@ -16,9 +16,9 @@ Architrave is also on [WordPress.org](https://wordpress.org/themes/architrave/).
 
 Needs WordPress 6.6 and PHP 8.0 or later.
 
-## Make it your own
+## Vibetiles
 
-The free [Vibetiles](https://wordpress.org/plugins/vibetiles/) plugin adds a Design panel to your site. Change colours, fonts, sizes and spacing right on the page.
+[Vibetiles](https://wordpress.org/plugins/vibetiles/) is an experimental plugin of ours, still in beta. It adds a Design panel to your site, where you change colours, fonts, sizes and spacing right on the page.
 
 ## What is in this repository
 
